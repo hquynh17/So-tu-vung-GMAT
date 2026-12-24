@@ -35,5 +35,6 @@ Sổ cũ trên Claude: https://claude.ai/artifact/XeKwQRfdemrF1he94DBKTh (collec
 - Giao diện toàn bộ bằng tiếng Anh, chỉ nghĩa (`vi`) là tiếng Việt.
 - Tab Danh sách: tìm, lọc theo lĩnh vực, bài đọc, nhóm 10 số (1–10, 11–20...), nút In.
 - Tab Flashcard: mặt trước là từ + IPA, mặt sau là nghĩa + ví dụ, có nút Trộn thẻ.
+- Nút UK / US trên flashcard đọc từ bằng giọng có sẵn của trình duyệt (Web Speech API), từ mới tự có âm thanh. Link Cambridge mở trang từ điển để nghe bản thu gốc.
 - Nút Xóa trên web chỉ ẩn từ trên trình duyệt đang dùng (lưu localStorage). Muốn xóa hẳn trên mọi máy thì sửa `words.json`.
 - Giữ thiết kế đơn giản, không thêm thư viện hay bước build.

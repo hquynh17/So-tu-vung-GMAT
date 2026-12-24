@@ -46,6 +46,9 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 .nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:16px}
 .nav button{font:inherit;min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .nav button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.say button{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.say svg{width:20px;height:20px;fill:currentColor}
+.say a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
 #pos{min-width:5.5em;text-align:center;font-variant-numeric:tabular-nums}
 .tabs button:focus-visible,#card:focus-visible,.nav button:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .note{color:var(--mute);padding:24px 0}
@@ -83,6 +86,7 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 <main class="band"><div class="wrap">
 <section id="flash" aria-label="Flashcards" hidden>
 <button id="card" type="button" aria-live="polite"></button>
+<div class="nav say"><button id="uk" type="button" aria-label="Listen, British pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>UK</button><button id="us" type="button" aria-label="Listen, American pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>US</button><a id="cam" target="_blank" rel="noopener">Cambridge</a></div>
 <div class="nav"><button id="pv" type="button">Previous</button><span id="pos"></span><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button></div>
 </section>
 <div class="scroll" id="list"><table class="stack">
@@ -131,9 +135,26 @@ function draw(){
   $('card').innerHTML=back
     ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
     :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}</span><span class="hint">Tap to see the meaning</span>`;
+  $('cam').href='https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q='+encodeURIComponent(plain(w.term).split(',')[0]);
   $('pos').textContent=(at+1)+' / '+deck.length;
 }
-function go(d){if(!deck.length)return;at=(at+d+deck.length)%deck.length;back=false;draw()}
+// Text to read aloud: drop notes in brackets, "a / b" becomes "a, b"
+function plain(t){return t.replace('(something)','something').replace(/\([^)]*\)/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').trim()}
+const synth=window.speechSynthesis;let utter;
+synth?.getVoices();
+function say(lang){
+  const w=all.find(x=>x.id===deck[at]);if(!w||!synth)return;
+  const vs=synth.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===lang.toLowerCase());
+  utter=new SpeechSynthesisUtterance(plain(w.term));
+  utter.lang=lang;utter.rate=.9;
+  const v=vs.find(v=>/natural|premium|enhanced/i.test(v.name))||vs.find(v=>/google/i.test(v.name))||vs[0];
+  if(v)utter.voice=v;
+  synth.cancel();synth.speak(utter);
+}
+$('uk').hidden=$('us').hidden=!synth;
+$('uk').addEventListener('click',()=>say('en-GB'));
+$('us').addEventListener('click',()=>say('en-US'));
+function go(d){if(!deck.length)return;synth?.cancel();at=(at+d+deck.length)%deck.length;back=false;draw()}
 function show(m){mode=m;$('tl').setAttribute('aria-pressed',m==='list');$('tf').setAttribute('aria-pressed',m==='flash');draw()}
 $('tl').addEventListener('click',()=>show('list'));
 $('tf').addEventListener('click',()=>show('flash'));
