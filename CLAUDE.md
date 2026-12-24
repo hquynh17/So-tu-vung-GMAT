@@ -15,7 +15,7 @@ Trả lời chủ repo bằng tiếng Việt, ngắn gọn.
    - `vi`: 1–2 nghĩa tiếng Việt chính.
    - `ex`: một câu ví dụ đơn giản bằng tiếng Anh.
    - `level`: cấp CEFR (B2, C1, C2). Chủ yếu C1/C2, có thể có B2.
-   - `field`: lĩnh vực, ví dụ "Thông dụng", "Kinh tế", "Sức khỏe (thông dụng)", "Khoa học (chuyên ngành)". Dùng lại các giá trị đã có khi phù hợp.
+   - `field`: lĩnh vực, **viết tiếng Anh**: "General", "Academic", "Economics", "Legal", "Health (general)", "General science", "Biology / Medicine", "Science (specialised)". Dùng lại các giá trị đã có khi phù hợp.
    - `src`: nguồn, ví dụ "OG Verbal" hoặc tên bài đọc.
 2. **Bỏ qua từ đã có** trong file (so `term` không phân biệt hoa thường). Báo lại những từ đã bỏ qua.
 3. Chỉ thêm từ hữu ích, không quá chuyên ngành (ví dụ "circadian rhythm" thì thêm, "suprachiasmatic nuclei" thì không), trừ khi người dùng yêu cầu rõ.
@@ -24,7 +24,15 @@ Trả lời chủ repo bằng tiếng Việt, ngắn gọn.
 ## Khi được nhờ xóa từ
 Xóa object của từ đó khỏi `words.json`. **Không đánh số lại** các từ còn lại, vì người dùng theo dõi việc in theo số. Commit và push lên `main`.
 
+## Khi được nhờ "đồng bộ sổ cũ lên GitHub"
+Sổ cũ trên Claude: https://claude.ai/artifact/XeKwQRfdemrF1he94DBKTh (collection `words`, mỗi document có id = `id` ở đây). Người dùng thêm/xóa từ ở đó rồi nhờ đồng bộ.
+1. Đọc toàn bộ collection `words` của sổ cũ.
+2. Từ có trong sổ cũ mà chưa có trong `words.json` (theo `id`): thêm vào, giữ nguyên `no`. Đổi `field` tiếng Việt sang tiếng Anh theo danh sách trên. Bỏ trường `added`.
+3. Từ có trong `words.json` mà không còn trong sổ cũ: chỉ xóa nếu `no` của nó nhỏ hơn hoặc bằng `no` lớn nhất trong sổ cũ (tức là đã bị xóa ở sổ cũ). Từ có `no` lớn hơn là từ được thêm thẳng lên GitHub sau này, giữ lại.
+4. Không đánh số lại. Commit và push lên `main`, báo lại số từ đã thêm/xóa.
+
 ## Web
+- Giao diện toàn bộ bằng tiếng Anh, chỉ nghĩa (`vi`) là tiếng Việt.
 - Tab Danh sách: tìm, lọc theo lĩnh vực, bài đọc, nhóm 10 số (1–10, 11–20...), nút In.
 - Tab Flashcard: mặt trước là từ + IPA, mặt sau là nghĩa + ví dụ, có nút Trộn thẻ.
 - Nút Xóa trên web chỉ ẩn từ trên trình duyệt đang dùng (lưu localStorage). Muốn xóa hẳn trên mọi máy thì sửa `words.json`.

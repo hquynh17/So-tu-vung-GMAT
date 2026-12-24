@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Sổ từ vựng</title>
+<title>Vocabulary Notebook</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Noto+Sans:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -66,31 +66,31 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 </head>
 <body>
 <header class="band"><div class="wrap">
-<h1>Sổ từ vựng</h1>
-<p id="sub">Từ và cụm từ gặp khi học GMAT, kèm phiên âm, nghĩa và ví dụ.</p>
-<div class="tabs"><button id="tl" type="button" aria-pressed="true">Danh sách</button><button id="tf" type="button" aria-pressed="false">Flashcard</button></div>
+<h1>Vocabulary Notebook</h1>
+<p id="sub">Words and phrases from GMAT study, with IPA, meaning and examples.</p>
+<div class="tabs"><button id="tl" type="button" aria-pressed="true">List</button><button id="tf" type="button" aria-pressed="false">Flashcards</button></div>
 <div class="bar">
-<input id="q" type="search" placeholder="Tìm từ hoặc nghĩa..." aria-label="Tìm từ">
-<select id="f" aria-label="Lọc lĩnh vực"><option value="">Mọi lĩnh vực</option></select>
-<select id="s" aria-label="Lọc bài đọc"><option value="">Mọi bài đọc</option></select>
-<select id="r" aria-label="Lọc theo số thứ tự"><option value="">Mọi số</option></select>
-<button id="pr" class="btn" type="button">In</button>
+<input id="q" type="search" placeholder="Search word or meaning..." aria-label="Search">
+<select id="f" aria-label="Filter by field"><option value="">All fields</option></select>
+<select id="s" aria-label="Filter by source"><option value="">All sources</option></select>
+<select id="r" aria-label="Filter by number"><option value="">All numbers</option></select>
+<button id="pr" class="btn" type="button">Print</button>
 <button id="unhide" class="btn ghost" type="button" hidden></button>
 <span class="count" id="n"></span>
 </div>
 </div></header>
 
 <main class="band"><div class="wrap">
-<section id="flash" aria-label="Flashcard" hidden>
+<section id="flash" aria-label="Flashcards" hidden>
 <button id="card" type="button" aria-live="polite"></button>
-<div class="nav"><button id="pv" type="button">Trước</button><span id="pos"></span><button id="nx" type="button">Tiếp</button><button id="sh" type="button" aria-pressed="false">Trộn thẻ</button></div>
+<div class="nav"><button id="pv" type="button">Previous</button><span id="pos"></span><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button></div>
 </section>
 <div class="scroll" id="list"><table class="stack">
-<thead><tr><th>Số</th><th>Từ / cụm từ</th><th>IPA</th><th>Nghĩa</th><th>Ví dụ</th><th></th></tr></thead>
+<thead><tr><th>No.</th><th>Word / phrase</th><th>IPA</th><th>Meaning</th><th>Example</th><th></th></tr></thead>
 <tbody id="rows"></tbody>
 </table></div>
-<p class="note" id="msg">Đang tải từ vựng...</p>
-<div id="toast" hidden><span id="tmsg"></span><button id="undo" type="button">Hoàn tác</button></div>
+<p class="note" id="msg">Loading words...</p>
+<div id="toast" hidden><span id="tmsg"></span><button id="undo" type="button">Undo</button></div>
 </div></main>
 
 <script>
@@ -102,18 +102,18 @@ let all=[],words=[],hidden=new Set(),last=null,tt;
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch(e){}};
 function fill(sel,vals,label){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
-function ranges(){const sel=$('r'),cur=sel.value,max=Math.max(0,...all.map(w=>+w.no||0));let h='<option value="">Mọi số</option>';for(let a=1;a<=max;a+=10)h+=`<option value="${a}"${String(a)===cur?' selected':''}>${a}–${a+9}</option>`;sel.innerHTML=h}
+function ranges(){const sel=$('r'),cur=sel.value,max=Math.max(0,...all.map(w=>+w.no||0));let h='<option value="">All numbers</option>';for(let a=1;a<=max;a+=10)h+=`<option value="${a}"${String(a)===cur?' selected':''}>${a}–${a+9}</option>`;sel.innerHTML=h}
 let shown=[],mode='list',deck=[],at=0,back=false,mix=false;
 function render(){
   words=all.filter(w=>!hidden.has(w.id));
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,s=$('s').value,r=+$('r').value;
   const list=words.filter(w=>(!f||w.field===f)&&(!s||w.src===s)&&(!r||(w.no>=r&&w.no<r+10))&&(!q||(w.term+' '+w.vi).toLowerCase().includes(q)));
-  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="Số">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b><span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Nghĩa">${esc(w.vi)}</td><td class="ex" data-l="Ví dụ">${esc(w.ex)}</td><td><button class="del" type="button" data-id="${esc(w.id)}" aria-label="Xóa ${esc(w.term)}">Xóa</button></td></tr>`).join('');
+  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="No.">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b><span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Meaning">${esc(w.vi)}</td><td class="ex" data-l="Example">${esc(w.ex)}</td><td><button class="del" type="button" data-id="${esc(w.id)}" aria-label="Delete ${esc(w.term)}">Delete</button></td></tr>`).join('');
   shown=list;deal();
-  $('n').textContent=list.length+' / '+words.length+' từ';
+  $('n').textContent=list.length+' / '+words.length+' words';
   const h=all.filter(w=>hidden.has(w.id)).length;
-  $('unhide').hidden=!h;$('unhide').textContent='Hiện lại '+h+' từ đã xóa';
-  $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent='Không có từ nào khớp.';
+  $('unhide').hidden=!h;$('unhide').textContent='Show '+h+' deleted word'+(h>1?'s':'');
+  $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent='No matching words.';
 }
 function deal(again){
   const ids=shown.map(w=>w.id),cur=deck[at];
@@ -129,8 +129,8 @@ function draw(){
   $('flash').hidden=mode!=='flash'||!w;$('list').hidden=mode==='flash';
   if(!w)return;
   $('card').innerHTML=back
-    ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Chạm để xem lại từ</span>`
-    :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}</span><span class="hint">Chạm để xem nghĩa</span>`;
+    ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
+    :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}</span><span class="hint">Tap to see the meaning</span>`;
   $('pos').textContent=(at+1)+' / '+deck.length;
 }
 function go(d){if(!deck.length)return;at=(at+d+deck.length)%deck.length;back=false;draw()}
@@ -142,22 +142,22 @@ $('pv').addEventListener('click',()=>go(-1));
 $('nx').addEventListener('click',()=>go(1));
 $('sh').addEventListener('click',()=>{mix=!mix;$('sh').setAttribute('aria-pressed',mix);deal(true)});
 document.addEventListener('keydown',e=>{if(mode!=='flash'||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
-$('pr').addEventListener('click',()=>{show('list');const r=$('r').value;const t=document.title;document.title='Sổ từ vựng'+(r?' '+r+'-'+(+r+9):'');print();document.title=t});
+$('pr').addEventListener('click',()=>{show('list');const r=$('r').value;const t=document.title;document.title='Vocabulary Notebook'+(r?' '+r+'-'+(+r+9):'');print();document.title=t});
 ['q','f','s','r'].forEach(id=>$(id).addEventListener('input',render));
 $('rows').addEventListener('click',e=>{
   const b=e.target.closest('.del');if(!b)return;
   const w=all.find(x=>x.id===b.dataset.id);if(!w)return;
   hidden.add(w.id);save();last=w.id;render();
-  $('tmsg').textContent='Đã xóa "'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000);
+  $('tmsg').textContent='Deleted "'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000);
 });
 $('undo').addEventListener('click',()=>{if(!last)return;hidden.delete(last);save();last=null;$('toast').hidden=true;render()});
 $('unhide').addEventListener('click',()=>{hidden.clear();save();render()});
 fetch('words.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   all=d.sort((a,b)=>(a.no??1e9)-(b.no??1e9));
-  ranges();fill($('f'),all.map(w=>w.field),'Mọi lĩnh vực');fill($('s'),all.map(w=>w.src),'Mọi bài đọc');
-  if(!all.length)$('msg').textContent='Chưa có từ nào.';
+  ranges();fill($('f'),all.map(w=>w.field),'All fields');fill($('s'),all.map(w=>w.src),'All sources');
+  if(!all.length)$('msg').textContent='No words yet.';
   render();
-}).catch(()=>{$('msg').textContent='Không tải được từ vựng. Thử mở lại trang.'});
+}).catch(()=>{$('msg').textContent='Could not load words. Try reopening the page.'});
 }
 </script>
 </body>
