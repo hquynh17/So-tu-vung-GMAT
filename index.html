@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sổ từ vựng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Noto+Sans:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10141c);--ink:light-dark(#141821,#e8ebf1);--mute:light-dark(#5b6475,#9aa3b5);--line:light-dark(#e3e6ec,#262d3a);--band:light-dark(#173a8a,#0d1f4d);--acc:#ff5a36;--chip:light-dark(#eef2fb,#1b2335)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{background:var(--band);color:#fff}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 6px;font-weight:800}
+header p{margin:0;opacity:.85}
+.wrap{max-width:1240px;margin:0 auto}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+input,select{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid transparent;background:#fff;color:#141821}
+input{flex:1 1 220px}
+input:focus,select:focus{outline:3px solid var(--acc);outline-offset:1px}
+.count{color:#fff;opacity:.85;font-size:14px}
+.btn{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border-radius:10px;border:0;background:var(--acc);color:#fff;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid #ffffff66;font-weight:400}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:2px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+td.t b{font-size:17px;display:block}
+.ipa{font-family:"Noto Sans","Segoe UI","Arial Unicode MS",sans-serif;color:var(--mute)}
+.tag{display:inline-block;margin:4px 4px 0 0;padding:1px 8px;border-radius:99px;background:var(--chip);font-size:13px}
+.tag.lv{background:var(--acc);color:#fff;font-weight:600}
+.ex{font-style:italic}
+td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
+.tabs{display:flex;gap:8px;margin-top:20px}
+.tabs button{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid #ffffff66;background:transparent;color:#fff;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:#173a8a;border-color:#fff}
+#flash{max-width:680px;margin:0 auto}
+#card{font:inherit;color:var(--ink);width:100%;min-height:320px;padding:28px 24px;border:1px solid var(--line);border-radius:18px;background:var(--chip);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;overflow-wrap:anywhere}
+#card .w{font-size:clamp(28px,6vw,42px);line-height:1.15;font-weight:800}
+#card .ipa{font-size:20px}
+#card .m{font-size:clamp(20px,4vw,26px);line-height:1.35;font-weight:600}
+#card .ex{font-size:18px}
+#card .hint{font-size:13px;color:var(--mute);margin-top:8px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:16px}
+.nav button{font:inherit;min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.nav button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+#pos{min-width:5.5em;text-align:center;font-variant-numeric:tabular-nums}
+.tabs button:focus-visible,#card:focus-visible,.nav button:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.note{color:var(--mute);padding:24px 0}
+.del{font:inherit;font-size:13px;min-height:36px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer}
+.del:hover,.del:focus-visible{color:var(--acc);border-color:var(--acc)}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;background:#141821;color:#fff;padding:10px 14px;border-radius:12px;display:flex;gap:12px;align-items:center;box-shadow:0 6px 24px #0004}
+#toast button{font:inherit;background:var(--acc);color:#fff;border:0;border-radius:8px;min-height:36px;padding:4px 12px;cursor:pointer}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}.stack td.t{padding-inline-start:0}.stack td.t::before{display:none}}
+@media print{
+ .tabs,#flash,header .bar,.del,#toast,th:last-child,td:last-child,.noprint{display:none!important}
+ header{background:none;color:#000;padding-block:8px}body{background:#fff;color:#000}
+ .scroll{overflow:visible}table,tbody{display:block;font-size:12px}thead{display:none}
+ tr,.stack tr{display:grid!important;grid-template-columns:2.5em 1.5fr 1.3fr 1.6fr 2fr;gap:0 8px;padding:6px 0;border-bottom:1px solid #ccc;break-inside:avoid}
+ td,.stack td{display:block!important;border:0;padding:0!important;font-size:12px}.stack td::before{display:none}
+ td.t b{font-size:13px}.tag{font-size:10px;padding:0 6px}
+}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Sổ từ vựng</h1>
+<p id="sub">Từ và cụm từ gặp khi học GMAT, kèm phiên âm, nghĩa và ví dụ.</p>
+<div class="tabs"><button id="tl" type="button" aria-pressed="true">Danh sách</button><button id="tf" type="button" aria-pressed="false">Flashcard</button></div>
+<div class="bar">
+<input id="q" type="search" placeholder="Tìm từ hoặc nghĩa..." aria-label="Tìm từ">
+<select id="f" aria-label="Lọc lĩnh vực"><option value="">Mọi lĩnh vực</option></select>
+<select id="s" aria-label="Lọc bài đọc"><option value="">Mọi bài đọc</option></select>
+<select id="r" aria-label="Lọc theo số thứ tự"><option value="">Mọi số</option></select>
+<button id="pr" class="btn" type="button">In</button>
+<button id="unhide" class="btn ghost" type="button" hidden></button>
+<span class="count" id="n"></span>
+</div>
+</div></header>
+
+<main class="band"><div class="wrap">
+<section id="flash" aria-label="Flashcard" hidden>
+<button id="card" type="button" aria-live="polite"></button>
+<div class="nav"><button id="pv" type="button">Trước</button><span id="pos"></span><button id="nx" type="button">Tiếp</button><button id="sh" type="button" aria-pressed="false">Trộn thẻ</button></div>
+</section>
+<div class="scroll" id="list"><table class="stack">
+<thead><tr><th>Số</th><th>Từ / cụm từ</th><th>IPA</th><th>Nghĩa</th><th>Ví dụ</th><th></th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<p class="note" id="msg">Đang tải từ vựng...</p>
+<div id="toast" hidden><span id="tmsg"></span><button id="undo" type="button">Hoàn tác</button></div>
+</div></main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='sotuvung-hidden';
+let all=[],words=[],hidden=new Set(),last=null,tt;
+try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch(e){}};
+function fill(sel,vals,label){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
+function ranges(){const sel=$('r'),cur=sel.value,max=Math.max(0,...all.map(w=>+w.no||0));let h='<option value="">Mọi số</option>';for(let a=1;a<=max;a+=10)h+=`<option value="${a}"${String(a)===cur?' selected':''}>${a}–${a+9}</option>`;sel.innerHTML=h}
+let shown=[],mode='list',deck=[],at=0,back=false,mix=false;
+function render(){
+  words=all.filter(w=>!hidden.has(w.id));
+  const q=$('q').value.trim().toLowerCase(),f=$('f').value,s=$('s').value,r=+$('r').value;
+  const list=words.filter(w=>(!f||w.field===f)&&(!s||w.src===s)&&(!r||(w.no>=r&&w.no<r+10))&&(!q||(w.term+' '+w.vi).toLowerCase().includes(q)));
+  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="Số">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b><span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Nghĩa">${esc(w.vi)}</td><td class="ex" data-l="Ví dụ">${esc(w.ex)}</td><td><button class="del" type="button" data-id="${esc(w.id)}" aria-label="Xóa ${esc(w.term)}">Xóa</button></td></tr>`).join('');
+  shown=list;deal();
+  $('n').textContent=list.length+' / '+words.length+' từ';
+  const h=all.filter(w=>hidden.has(w.id)).length;
+  $('unhide').hidden=!h;$('unhide').textContent='Hiện lại '+h+' từ đã xóa';
+  $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent='Không có từ nào khớp.';
+}
+function deal(again){
+  const ids=shown.map(w=>w.id),cur=deck[at];
+  if(again||ids.length!==deck.length||ids.some(i=>!deck.includes(i))){
+    deck=ids;
+    if(mix)for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
+    const k=again?-1:deck.indexOf(cur);at=k<0?0:k;if(k<0)back=false;
+  }
+  draw();
+}
+function draw(){
+  const w=all.find(x=>x.id===deck[at]);
+  $('flash').hidden=mode!=='flash'||!w;$('list').hidden=mode==='flash';
+  if(!w)return;
+  $('card').innerHTML=back
+    ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Chạm để xem lại từ</span>`
+    :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}</span><span class="hint">Chạm để xem nghĩa</span>`;
+  $('pos').textContent=(at+1)+' / '+deck.length;
+}
+function go(d){if(!deck.length)return;at=(at+d+deck.length)%deck.length;back=false;draw()}
+function show(m){mode=m;$('tl').setAttribute('aria-pressed',m==='list');$('tf').setAttribute('aria-pressed',m==='flash');draw()}
+$('tl').addEventListener('click',()=>show('list'));
+$('tf').addEventListener('click',()=>show('flash'));
+$('card').addEventListener('click',()=>{back=!back;draw()});
+$('pv').addEventListener('click',()=>go(-1));
+$('nx').addEventListener('click',()=>go(1));
+$('sh').addEventListener('click',()=>{mix=!mix;$('sh').setAttribute('aria-pressed',mix);deal(true)});
+document.addEventListener('keydown',e=>{if(mode!=='flash'||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+$('pr').addEventListener('click',()=>{show('list');const r=$('r').value;const t=document.title;document.title='Sổ từ vựng'+(r?' '+r+'-'+(+r+9):'');print();document.title=t});
+['q','f','s','r'].forEach(id=>$(id).addEventListener('input',render));
+$('rows').addEventListener('click',e=>{
+  const b=e.target.closest('.del');if(!b)return;
+  const w=all.find(x=>x.id===b.dataset.id);if(!w)return;
+  hidden.add(w.id);save();last=w.id;render();
+  $('tmsg').textContent='Đã xóa "'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000);
+});
+$('undo').addEventListener('click',()=>{if(!last)return;hidden.delete(last);save();last=null;$('toast').hidden=true;render()});
+$('unhide').addEventListener('click',()=>{hidden.clear();save();render()});
+fetch('words.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  all=d.sort((a,b)=>(a.no??1e9)-(b.no??1e9));
+  ranges();fill($('f'),all.map(w=>w.field),'Mọi lĩnh vực');fill($('s'),all.map(w=>w.src),'Mọi bài đọc');
+  if(!all.length)$('msg').textContent='Chưa có từ nào.';
+  render();
+}).catch(()=>{$('msg').textContent='Không tải được từ vựng. Thử mở lại trang.'});
+}
+</script>
+</body>
+</html>
