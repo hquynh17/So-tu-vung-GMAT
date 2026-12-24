@@ -1659,5 +1659,16 @@
   "level": "B2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 152,
+  "id": "adversely-adv",
+  "term": "adversely",
+  "ipa": "/ˈædvɜːsli/",
+  "vi": "một cách tiêu cực, bất lợi (react adversely to: phản ứng xấu với)",
+  "ex": "Some patients reacted adversely to the new drug.",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
