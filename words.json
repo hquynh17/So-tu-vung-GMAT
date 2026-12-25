@@ -626,7 +626,8 @@
   "tip": "refute = prove false → bác bỏ có bằng chứng",
   "level": "C1",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 46,
@@ -639,7 +640,8 @@
   "tip": "pre- (trước) + science (khoa học) → biết trước như nhà khoa học",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 47,
@@ -652,7 +654,8 @@
   "tip": "in + still (vẫn còn) → dạy vào đầu và vẫn còn mãi = gieo vào",
   "level": "C1",
   "field": "General",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 48,
@@ -665,7 +668,8 @@
   "tip": "under (dưới) + current (dòng chảy) → dòng chảy ngầm",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 49,
@@ -678,7 +682,8 @@
   "tip": "lay = đặt xuống → đặt nỗi lo xuống = xoa dịu",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 50,
