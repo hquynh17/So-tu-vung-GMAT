@@ -65,13 +65,19 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
  td,.stack td{display:block!important;border:0;padding:0!important;font-size:12px}.stack td::before{display:none}
  td.t b{font-size:13px}.tag{font-size:10px;padding:0 6px}
 }
+.tabs{flex-wrap:wrap}
+.act{display:flex;flex-wrap:wrap;gap:6px}
+.act button,.nav .st{font:inherit;font-size:13px;min-height:36px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.act .l,.act .b,.nav #fl2,.nav #fb{border-color:var(--acc);color:var(--acc)}
+.nav .st{font-size:15px;min-height:44px;padding:8px 18px}
+#toast{bottom:auto!important;top:16px}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
 <h1>Vocabulary Notebook</h1>
 <p id="sub">Words and phrases from GMAT study, with IPA, meaning and examples.</p>
-<div class="tabs"><button id="tl" type="button" aria-pressed="true">List</button><button id="tf" type="button" aria-pressed="false">Flashcards</button></div>
+<div class="tabs"><button id="tl" type="button" aria-pressed="true">List</button><button id="tf" type="button" aria-pressed="false">Flashcards</button><button id="tn" type="button" aria-pressed="false">Learned</button><button id="ta" type="button" aria-pressed="false">Archive</button></div>
 <div class="bar">
 <input id="q" type="search" placeholder="Search word or meaning..." aria-label="Search">
 <select id="f" aria-label="Filter by field"><option value="">All fields</option></select>
@@ -88,6 +94,7 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 <button id="card" type="button" aria-live="polite"></button>
 <div class="nav say"><button id="uk" type="button" aria-label="Listen, British pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>UK</button><button id="us" type="button" aria-label="Listen, American pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>US</button><a id="cam" target="_blank" rel="noopener">Cambridge</a></div>
 <div class="nav"><button id="pv" type="button">Previous</button><span id="pos"></span><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button></div>
+<div class="nav"><button id="fk" class="st" type="button">Known</button><button id="fl2" class="st" type="button">Learned</button><button id="fb" class="st" type="button" hidden>Study again</button></div>
 </section>
 <div class="scroll" id="list"><table class="stack">
 <thead><tr><th>No.</th><th>Word / phrase</th><th>IPA</th><th>Meaning</th><th>Example</th><th></th></tr></thead>
@@ -102,7 +109,11 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='sotuvung-hidden';
-let all=[],words=[],hidden=new Set(),last=null,tt;
+let all=[],words=[],hidden=new Set(),last=null,tt,stmap={};
+const SKEY='sotuvung-status';
+try{stmap=JSON.parse(localStorage.getItem(SKEY)||'{}')}catch(e){}
+const saveSt=()=>{try{localStorage.setItem(SKEY,JSON.stringify(stmap))}catch(e){}};
+const stat=w=>(w.id in stmap?stmap[w.id]:w.status)||'';
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch(e){}};
 function fill(sel,vals,label){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
@@ -111,26 +122,32 @@ let shown=[],mode='list',deck=[],at=0,back=false,mix=false;
 function render(){
   words=all.filter(w=>!hidden.has(w.id));
   const q=$('q').value.trim().toLowerCase(),f=$('f').value,s=$('s').value,r=+$('r').value;
-  const list=words.filter(w=>(!f||w.field===f)&&(!s||w.src===s)&&(!r||(w.no>=r&&w.no<r+10))&&(!q||(w.term+' '+w.vi).toLowerCase().includes(q)));
-  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="No.">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b><span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Meaning">${esc(w.vi)}</td><td class="ex" data-l="Example">${esc(w.ex)}</td><td><button class="del" type="button" data-id="${esc(w.id)}" aria-label="Delete ${esc(w.term)}">Delete</button></td></tr>`).join('');
+  const want=mode==='learned'?'learned':mode==='archive'?'known':'';
+  const pool=words.filter(w=>stat(w)===want);
+  const list=pool.filter(w=>(!f||w.field===f)&&(!s||w.src===s)&&(!r||(w.no>=r&&w.no<r+10))&&(!q||(w.term+' '+w.vi).toLowerCase().includes(q)));
+  const acts=w=>mode==='archive'?`<button class="b" type="button" data-act="" data-id="${esc(w.id)}">Study again</button>`:`<button class="k" type="button" data-act="known" data-id="${esc(w.id)}">Known</button><button class="l" type="button" data-act="learned" data-id="${esc(w.id)}">Learned</button>`;
+  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="No.">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b><span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Meaning">${esc(w.vi)}</td><td class="ex" data-l="Example">${esc(w.ex)}</td><td><div class="act">${acts(w)}<button class="del" type="button" data-id="${esc(w.id)}" aria-label="Delete ${esc(w.term)}">Delete</button></div></td></tr>`).join('');
   shown=list;deal();
-  $('n').textContent=list.length+' / '+words.length+' words';
+  const lab={list:'to learn',flash:'to learn',learned:'learned',archive:'known (archived)'}[mode];
+  $('n').textContent=list.length+' / '+pool.length+' '+lab+' · '+words.length+' total';
   const h=all.filter(w=>hidden.has(w.id)).length;
   $('unhide').hidden=!h;$('unhide').textContent='Show '+h+' deleted word'+(h>1?'s':'');
-  $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent='No matching words.';
+  $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent=pool.length?'No matching words.':{list:'No words left to learn.',flash:'No words left to learn.',learned:'No learned words yet.',archive:'No known words archived yet.'}[mode];
 }
 function deal(again){
   const ids=shown.map(w=>w.id),cur=deck[at];
   if(again||ids.length!==deck.length||ids.some(i=>!deck.includes(i))){
     deck=ids;
     if(mix)for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
-    const k=again?-1:deck.indexOf(cur);at=k<0?0:k;if(k<0)back=false;
+    const k=again?-1:deck.indexOf(cur);if(k>=0)at=k;else{back=false;if(again||at>=deck.length)at=0}
   }
   draw();
 }
 function draw(){
   const w=all.find(x=>x.id===deck[at]);
-  $('flash').hidden=mode!=='flash'||!w;$('list').hidden=mode==='flash';
+  const fm=mode==='flash'||mode==='learned';
+  $('flash').hidden=!fm||!w;$('list').hidden=fm;
+  $('fk').hidden=$('fl2').hidden=mode!=='flash';$('fb').hidden=mode!=='learned';
   if(!w)return;
   $('card').innerHTML=back
     ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
@@ -155,23 +172,32 @@ $('uk').hidden=$('us').hidden=!synth;
 $('uk').addEventListener('click',()=>say('en-GB'));
 $('us').addEventListener('click',()=>say('en-US'));
 function go(d){if(!deck.length)return;synth?.cancel();at=(at+d+deck.length)%deck.length;back=false;draw()}
-function show(m){mode=m;$('tl').setAttribute('aria-pressed',m==='list');$('tf').setAttribute('aria-pressed',m==='flash');draw()}
+function show(m){if(mode!==m){mode=m;deck=[];at=0;back=false}[['tl','list'],['tf','flash'],['tn','learned'],['ta','archive']].forEach(([id,v])=>$(id).setAttribute('aria-pressed',m===v));render()}
+$('tn').addEventListener('click',()=>show('learned'));
+$('ta').addEventListener('click',()=>show('archive'));
+function setStatus(w,st){if(!w)return;last={type:'st',id:w.id,had:w.id in stmap,prev:stmap[w.id]};stmap[w.id]=st;saveSt();render();
+  $('tmsg').textContent=(st==='known'?'Moved to Archive: ':st==='learned'?'Moved to Learned: ':'Back to study: ')+'"'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000)}
+const curW=()=>all.find(x=>x.id===deck[at]);
+$('fk').addEventListener('click',()=>setStatus(curW(),'known'));
+$('fl2').addEventListener('click',()=>setStatus(curW(),'learned'));
+$('fb').addEventListener('click',()=>setStatus(curW(),''));
 $('tl').addEventListener('click',()=>show('list'));
 $('tf').addEventListener('click',()=>show('flash'));
 $('card').addEventListener('click',()=>{back=!back;draw()});
 $('pv').addEventListener('click',()=>go(-1));
 $('nx').addEventListener('click',()=>go(1));
 $('sh').addEventListener('click',()=>{mix=!mix;$('sh').setAttribute('aria-pressed',mix);deal(true)});
-document.addEventListener('keydown',e=>{if(mode!=='flash'||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+document.addEventListener('keydown',e=>{if(!(mode==='flash'||mode==='learned')||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
 $('pr').addEventListener('click',()=>{show('list');const r=$('r').value;const t=document.title;document.title='Vocabulary Notebook'+(r?' '+r+'-'+(+r+9):'');print();document.title=t});
 ['q','f','s','r'].forEach(id=>$(id).addEventListener('input',render));
 $('rows').addEventListener('click',e=>{
+  const a=e.target.closest('[data-act]');if(a){setStatus(all.find(x=>x.id===a.dataset.id),a.dataset.act);return}
   const b=e.target.closest('.del');if(!b)return;
   const w=all.find(x=>x.id===b.dataset.id);if(!w)return;
-  hidden.add(w.id);save();last=w.id;render();
+  hidden.add(w.id);save();last={type:'del',id:w.id};render();
   $('tmsg').textContent='Deleted "'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000);
 });
-$('undo').addEventListener('click',()=>{if(!last)return;hidden.delete(last);save();last=null;$('toast').hidden=true;render()});
+$('undo').addEventListener('click',()=>{if(!last)return;if(last.type==='del'){hidden.delete(last.id);save()}else{if(last.had)stmap[last.id]=last.prev;else delete stmap[last.id];saveSt()}last=null;$('toast').hidden=true;render()});
 $('unhide').addEventListener('click',()=>{hidden.clear();save();render()});
 fetch('words.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   all=d.sort((a,b)=>(a.no??1e9)-(b.no??1e9));

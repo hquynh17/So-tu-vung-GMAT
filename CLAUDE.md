@@ -29,12 +29,14 @@ Sổ cũ trên Claude: https://claude.ai/artifact/XeKwQRfdemrF1he94DBKTh (collec
 1. Đọc toàn bộ collection `words` của sổ cũ.
 2. Từ có trong sổ cũ mà chưa có trong `words.json` (theo `id`): thêm vào, giữ nguyên `no`. Đổi `field` tiếng Việt sang tiếng Anh theo danh sách trên. Bỏ trường `added`.
 3. Từ có trong `words.json` mà không còn trong sổ cũ: chỉ xóa nếu `no` của nó nhỏ hơn hoặc bằng `no` lớn nhất trong sổ cũ (tức là đã bị xóa ở sổ cũ). Từ có `no` lớn hơn là từ được thêm thẳng lên GitHub sau này, giữ lại.
-4. Không đánh số lại. Commit và push lên `main`, báo lại số từ đã thêm/xóa.
+4. Chép cả trường `status` ("known" hoặc "learned") của từng từ từ sổ cũ sang `words.json`; từ không có `status` ở sổ cũ thì bỏ trường này.
+5. Không đánh số lại. Commit và push lên `main`, báo lại số từ đã thêm/xóa.
 
 ## Web
 - Giao diện toàn bộ bằng tiếng Anh, chỉ nghĩa (`vi`) là tiếng Việt.
 - Tab Danh sách: tìm, lọc theo lĩnh vực, bài đọc, nhóm 10 số (1–10, 11–20...), nút In.
 - Tab Flashcard: mặt trước là từ + IPA, mặt sau là nghĩa + ví dụ, có nút Trộn thẻ.
 - Nút UK / US trên flashcard đọc từ bằng giọng có sẵn của trình duyệt (Web Speech API), từ mới tự có âm thanh. Link Cambridge mở trang từ điển để nghe bản thu gốc.
+- Mỗi từ có nút Known (chuyển vào tab Archive) và Learned (chuyển vào tab Learned, dạng flashcard, có nút Study again để học lại). Trường `status` trong `words.json` là trạng thái mặc định; bấm trên web chỉ lưu trên trình duyệt đang dùng (localStorage). Sổ cũ trên Claude lưu `status` vào cơ sở dữ liệu nên đồng bộ mọi máy.
 - Nút Xóa trên web chỉ ẩn từ trên trình duyệt đang dùng (lưu localStorage). Muốn xóa hẳn trên mọi máy thì sửa `words.json`.
 - Giữ thiết kế đơn giản, không thêm thư viện hay bước build.
