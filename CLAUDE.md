@@ -37,6 +37,7 @@ Sổ cũ trên Claude: https://claude.ai/artifact/XeKwQRfdemrF1he94DBKTh (collec
 - Tab Danh sách: tìm, lọc theo lĩnh vực, bài đọc, nhóm 10 số (1–10, 11–20...), nút In.
 - Tab Flashcard: mặt trước là từ + IPA, mặt sau là nghĩa + ví dụ, có nút Trộn thẻ.
 - Nút UK / US trên flashcard đọc từ bằng giọng có sẵn của trình duyệt (Web Speech API), từ mới tự có âm thanh. Link Cambridge mở trang từ điển để nghe bản thu gốc.
-- Mỗi từ có nút Known (chuyển vào tab Archive) và Learned (chuyển vào tab Learned, dạng flashcard, có nút Study again để học lại). Trường `status` trong `words.json` là trạng thái mặc định; bấm trên web chỉ lưu trên trình duyệt đang dùng (localStorage). Sổ cũ trên Claude lưu `status` vào cơ sở dữ liệu nên đồng bộ mọi máy.
-- Nút Xóa trên web chỉ ẩn từ trên trình duyệt đang dùng (lưu localStorage). Muốn xóa hẳn trên mọi máy thì sửa `words.json`.
+- Mỗi từ có nút Known (chuyển vào tab Archive) và Learned (chuyển vào tab Learned, dạng flashcard, có nút Study again để học lại). Trạng thái lưu trong trường `status` của `words.json` ("known" / "learned").
+- Nút **Connect GitHub**: người dùng dán token GitHub (fine-grained, chỉ quyền Contents read/write cho repo này), lưu trong localStorage của máy đó. Khi đã kết nối, Add / Delete / Known / Learned ghi thẳng vào `words.json` qua GitHub API (mỗi thao tác là một commit). Chưa kết nối thì các nút chỉ lưu trên trình duyệt.
+- Vì web tự commit, **luôn `git pull` trước khi sửa `words.json`** và giữ nguyên trường `status`.
 - Giữ thiết kế đơn giản, không thêm thư viện hay bước build.

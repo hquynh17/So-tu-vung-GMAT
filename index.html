@@ -71,6 +71,12 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 .act .l,.act .b,.nav #fl2,.nav #fb{border-color:var(--acc);color:var(--acc)}
 .nav .st{font-size:15px;min-height:44px;padding:8px 18px}
 #toast{bottom:auto!important;top:16px}
+.panel{margin-top:16px;padding:16px;border-radius:14px;background:#ffffff1a;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.panel label{display:flex;flex-direction:column;gap:4px;font-size:13px}
+.panel .wide{grid-column:1/-1}.panel input{flex:none}
+.panel .acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#aerr,#gherr{color:#ffd2c7;font-size:14px}
+@media print{#gh,#sv,#add,.panel{display:none!important}}
 </style>
 </head>
 <body>
@@ -79,14 +85,32 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 <p id="sub">Words and phrases from GMAT study, with IPA, meaning and examples.</p>
 <div class="tabs"><button id="tl" type="button" aria-pressed="true">List</button><button id="tf" type="button" aria-pressed="false">Flashcards</button><button id="tn" type="button" aria-pressed="false">Learned</button><button id="ta" type="button" aria-pressed="false">Archive</button></div>
 <div class="bar">
+<button id="add" class="btn" type="button" hidden aria-expanded="false">+ Add</button>
 <input id="q" type="search" placeholder="Search word or meaning..." aria-label="Search">
 <select id="f" aria-label="Filter by field"><option value="">All fields</option></select>
 <select id="s" aria-label="Filter by source"><option value="">All sources</option></select>
 <select id="r" aria-label="Filter by number"><option value="">All numbers</option></select>
 <button id="pr" class="btn" type="button">Print</button>
 <button id="unhide" class="btn ghost" type="button" hidden></button>
+<button id="gh" class="btn ghost" type="button">Connect GitHub</button>
+<span class="count" id="sv" role="status"></span>
 <span class="count" id="n"></span>
 </div>
+<form id="ghf" class="panel" hidden>
+<label class="wide">GitHub token (saved only on this device)<input id="ght" type="password" autocomplete="off" placeholder="github_pat_..."></label>
+<div class="acts wide"><button class="btn" type="submit">Save token</button><button class="btn ghost" type="button" id="ghx">Disconnect</button><button class="btn ghost" type="button" id="ghc">Close</button><span id="gherr" role="status"></span></div>
+</form>
+<form id="addf" class="panel" hidden>
+<label>Word / phrase *<input id="a_term" required autocomplete="off"></label>
+<label>IPA<input id="a_ipa" autocomplete="off" placeholder="/.../"></label>
+<label class="wide">Meaning (Vietnamese) *<input id="a_vi" required autocomplete="off"></label>
+<label class="wide">Example<input id="a_ex" autocomplete="off"></label>
+<label>Level<select id="a_lv"><option>B1</option><option>B2</option><option selected>C1</option><option>C2</option></select></label>
+<label>Field<input id="a_field" list="fl" autocomplete="off" placeholder="e.g. General"></label>
+<label>Source<input id="a_src" list="sl" autocomplete="off" placeholder="e.g. OG Verbal"></label>
+<datalist id="fl"></datalist><datalist id="sl"></datalist>
+<div class="acts wide"><button class="btn" type="submit" id="asave">Save word</button><button class="btn ghost" type="button" id="acancel">Cancel</button><span id="aerr" role="status"></span></div>
+</form>
 </div></header>
 
 <main class="band"><div class="wrap">
@@ -113,7 +137,43 @@ let all=[],words=[],hidden=new Set(),last=null,tt,stmap={};
 const SKEY='sotuvung-status';
 try{stmap=JSON.parse(localStorage.getItem(SKEY)||'{}')}catch(e){}
 const saveSt=()=>{try{localStorage.setItem(SKEY,JSON.stringify(stmap))}catch(e){}};
-const stat=w=>(w.id in stmap?stmap[w.id]:w.status)||'';
+const lget=(k,d)=>{try{return localStorage.getItem(k)??d}catch(e){return d}};
+const lput=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+let tok=lget('gh-token','');
+const stat=w=>(tok?w.status:(w.id in stmap?stmap[w.id]:w.status))||'';
+// ---- GitHub saving ----
+const OWNER=location.hostname.split('.')[0],REPO=location.pathname.split('/').filter(Boolean)[0]||'';
+const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/words.json`;
+let sha=null,queue=Promise.resolve();
+const enc=t=>{const b=new TextEncoder().encode(t);let s='';for(let i=0;i<b.length;i+=8192)s+=String.fromCharCode(...b.subarray(i,i+8192));return btoa(s)};
+const dec=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+const hdr=()=>({Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'});
+async function ghGet(){const r=await fetch(API+'?ref=main&t='+Date.now(),{headers:hdr(),cache:'no-store'});if(!r.ok)throw r.status;const j=await r.json();sha=j.sha;return JSON.parse(dec(j.content))}
+async function ghPut(msg){const r=await fetch(API,{method:'PUT',headers:hdr(),body:JSON.stringify({message:msg,content:enc(JSON.stringify(all,null,1)+'\n'),sha,branch:'main'})});if(r.status===409||r.status===422)throw 'conflict';if(!r.ok)throw r.status;sha=(await r.json()).content.sha}
+function sv(t){$('sv').textContent=t}
+function op(fn,msg){fn(all);render();sv('Saving…');
+  queue=queue.then(async()=>{try{await ghPut(msg)}catch(e){if(e!=='conflict')throw e;all=(await ghGet()).sort((a,b)=>(a.no??1e9)-(b.no??1e9));fn(all);render();await ghPut(msg)}sv('Saved ✓')})
+    .catch(e=>{sv(e===401||e===403||e===404?'Not saved: token invalid or no access':'Not saved – check your connection')})}
+function ghUi(){$('gh').textContent=tok?'GitHub connected ✓':'Connect GitHub';$('add').hidden=!tok;$('unhide').hidden=$('unhide').hidden||!!tok}
+$('gh').addEventListener('click',()=>{$('ghf').hidden=!$('ghf').hidden;$('gherr').textContent='';if(!$('ghf').hidden)$('ght').focus()});
+$('ghc').addEventListener('click',()=>{$('ghf').hidden=true});
+$('ghx').addEventListener('click',()=>{tok='';lput('gh-token',null);$('ght').value='';$('ghf').hidden=true;sv('');ghUi();load()});
+$('ghf').addEventListener('submit',async e=>{e.preventDefault();const t=$('ght').value.trim();if(!t)return;const old=tok;tok=t;$('gherr').textContent='Checking…';
+  try{const d=await ghGet();lput('gh-token',t);$('ght').value='';$('ghf').hidden=true;setAll(d);ghUi();sv('Connected – changes now save to GitHub');}
+  catch(err){tok=old;$('gherr').textContent=err===401?'Token not accepted.':err===403||err===404?'Token has no access to '+REPO+'.':'Could not reach GitHub.'}});
+// Add word
+const slug=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/gi,'d').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'word';
+function openAdd(o){$('addf').hidden=!o;$('add').setAttribute('aria-expanded',o);$('aerr').textContent='';if(o)$('a_term').focus()}
+$('add').addEventListener('click',()=>openAdd($('addf').hidden));
+$('acancel').addEventListener('click',()=>{$('addf').reset();openAdd(false)});
+$('addf').addEventListener('submit',e=>{e.preventDefault();if(!tok)return;
+  const term=$('a_term').value.trim(),vi=$('a_vi').value.trim();if(!term||!vi){$('aerr').textContent='Word and meaning are required.';return}
+  if(all.some(w=>w.term.trim().toLowerCase()===term.toLowerCase())){$('aerr').textContent='"'+term+'" is already in the notebook.';return}
+  let id=slug(term),k=2;const ids=new Set(all.map(w=>w.id));while(ids.has(id))id=slug(term)+'-'+k++;
+  const no=Math.max(0,...all.map(w=>+w.no||0))+1;
+  const w={no,id,term,ipa:$('a_ipa').value.trim(),vi,ex:$('a_ex').value.trim(),level:$('a_lv').value,field:$('a_field').value.trim()||'General',src:$('a_src').value.trim()};
+  op(a=>{if(!a.some(x=>x.id===id))a.push(w)},'Thêm từ '+no+': '+term);
+  const f=w.field,s=w.src;$('addf').reset();$('a_field').value=f;$('a_src').value=s;$('aerr').textContent='Added #'+no+' "'+term+'"';$('a_term').focus()});
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch(e){}};
 function fill(sel,vals,label){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
@@ -131,7 +191,7 @@ function render(){
   const lab={list:'to learn',flash:'to learn',learned:'learned',archive:'known (archived)'}[mode];
   $('n').textContent=list.length+' / '+pool.length+' '+lab+' · '+words.length+' total';
   const h=all.filter(w=>hidden.has(w.id)).length;
-  $('unhide').hidden=!h;$('unhide').textContent='Show '+h+' deleted word'+(h>1?'s':'');
+  $('unhide').hidden=!h||!!tok;$('unhide').textContent='Show '+h+' deleted word'+(h>1?'s':'');
   $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent=pool.length?'No matching words.':{list:'No words left to learn.',flash:'No words left to learn.',learned:'No learned words yet.',archive:'No known words archived yet.'}[mode];
 }
 function deal(again){
@@ -175,7 +235,10 @@ function go(d){if(!deck.length)return;synth?.cancel();at=(at+d+deck.length)%deck
 function show(m){if(mode!==m){mode=m;deck=[];at=0;back=false}[['tl','list'],['tf','flash'],['tn','learned'],['ta','archive']].forEach(([id,v])=>$(id).setAttribute('aria-pressed',m===v));render()}
 $('tn').addEventListener('click',()=>show('learned'));
 $('ta').addEventListener('click',()=>show('archive'));
-function setStatus(w,st){if(!w)return;last={type:'st',id:w.id,had:w.id in stmap,prev:stmap[w.id]};stmap[w.id]=st;saveSt();render();
+function setStatus(w,st,quiet){if(!w)return;
+  if(tok){const prev=w.status||'';last={type:'gst',id:w.id,prev};op(a=>{const x=a.find(y=>y.id===w.id);if(x){if(st)x.status=st;else delete x.status}},(st?'Đánh dấu '+st:'Học lại')+': '+w.term)}
+  else{last={type:'st',id:w.id,had:w.id in stmap,prev:stmap[w.id]};stmap[w.id]=st;saveSt();render()}
+  if(quiet)return;
   $('tmsg').textContent=(st==='known'?'Moved to Archive: ':st==='learned'?'Moved to Learned: ':'Back to study: ')+'"'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000)}
 const curW=()=>all.find(x=>x.id===deck[at]);
 $('fk').addEventListener('click',()=>setStatus(curW(),'known'));
@@ -194,17 +257,26 @@ $('rows').addEventListener('click',e=>{
   const a=e.target.closest('[data-act]');if(a){setStatus(all.find(x=>x.id===a.dataset.id),a.dataset.act);return}
   const b=e.target.closest('.del');if(!b)return;
   const w=all.find(x=>x.id===b.dataset.id);if(!w)return;
-  hidden.add(w.id);save();last={type:'del',id:w.id};render();
+  if(tok){last={type:'gdel',w:{...w}};op(a=>{const i=a.findIndex(y=>y.id===w.id);if(i>=0)a.splice(i,1)},'Xóa từ: '+w.term)}
+  else{hidden.add(w.id);save();last={type:'del',id:w.id};render()}
   $('tmsg').textContent='Deleted "'+w.term+'"';$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;last=null},8000);
 });
-$('undo').addEventListener('click',()=>{if(!last)return;if(last.type==='del'){hidden.delete(last.id);save()}else{if(last.had)stmap[last.id]=last.prev;else delete stmap[last.id];saveSt()}last=null;$('toast').hidden=true;render()});
+$('undo').addEventListener('click',()=>{if(!last)return;const l=last;if(l.type==='gdel'){last=null;$('toast').hidden=true;op(a=>{if(!a.some(y=>y.id===l.w.id)){a.push(l.w);a.sort((x,y)=>(x.no??1e9)-(y.no??1e9))}},'Hoàn tác xóa: '+l.w.term);return}if(l.type==='gst'){last=null;$('toast').hidden=true;setStatus(all.find(y=>y.id===l.id),l.prev,true);return}if(l.type==='del'){hidden.delete(last.id);save()}else{if(last.had)stmap[last.id]=last.prev;else delete stmap[last.id];saveSt()}last=null;$('toast').hidden=true;render()});
 $('unhide').addEventListener('click',()=>{hidden.clear();save();render()});
-fetch('words.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+function setAll(d){
   all=d.sort((a,b)=>(a.no??1e9)-(b.no??1e9));
   ranges();fill($('f'),all.map(w=>w.field),'All fields');fill($('s'),all.map(w=>w.src),'All sources');
+  $('fl').innerHTML=[...new Set(all.map(w=>w.field))].filter(Boolean).sort().map(v=>`<option value="${esc(v)}">`).join('');
+  $('sl').innerHTML=[...new Set(all.map(w=>w.src))].filter(Boolean).sort().map(v=>`<option value="${esc(v)}">`).join('');
   if(!all.length)$('msg').textContent='No words yet.';
-  render();
-}).catch(()=>{$('msg').textContent='Could not load words. Try reopening the page.'});
+  render();ghUi();
+}
+function load(){
+  const plainLoad=()=>fetch('words.json',{cache:'no-store'}).then(r=>r.json()).then(setAll).catch(()=>{$('msg').textContent='Could not load words. Try reopening the page.'});
+  if(tok)ghGet().then(setAll).catch(e=>{sv(e===401?'GitHub token expired – reconnect to save':'Could not reach GitHub – showing the published list');plainLoad()});
+  else plainLoad();
+}
+ghUi();load();
 }
 </script>
 </body>
