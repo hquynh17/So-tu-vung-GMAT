@@ -49,7 +49,9 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 .say button{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .say svg{width:20px;height:20px;fill:currentColor}
 .say a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
-#pos{min-width:5.5em;text-align:center;font-variant-numeric:tabular-nums}
+#pos{display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+#posn{width:4.5em;min-height:44px;padding:6px 8px;text-align:center;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);font:inherit}
+#posn::-webkit-inner-spin-button{opacity:.4}
 .tabs button:focus-visible,#card:focus-visible,.nav button:focus-visible,.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .note{color:var(--mute);padding:24px 0}
 .del{font:inherit;font-size:13px;min-height:36px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer}
@@ -118,7 +120,7 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 <section id="flash" aria-label="Flashcards" hidden>
 <button id="card" type="button" aria-live="polite"></button>
 <div class="nav say"><button id="uk" type="button" aria-label="Listen, British pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>UK</button><button id="us" type="button" aria-label="Listen, American pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>US</button><a id="cam" target="_blank" rel="noopener">Cambridge</a></div>
-<div class="nav"><button id="pv" type="button">Previous</button><span id="pos"></span><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button></div>
+<div class="nav"><button id="pv" type="button">Previous</button><label id="pos"><input id="posn" type="number" min="1" inputmode="numeric" aria-label="Go to card number"><span id="tot"></span></label><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button></div>
 <div class="nav"><button id="fk" class="st" type="button">Known</button><button id="fl2" class="st" type="button">Learned</button><button id="fb" class="st" type="button" hidden>Study again</button></div>
 </section>
 <div class="scroll" id="list"><table class="stack">
@@ -179,6 +181,7 @@ try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...hidden]))}catch(e){}};
 function fill(sel,vals,label){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+[...new Set(vals)].filter(Boolean).sort().map(v=>`<option${v===cur?' selected':''}>${esc(v)}</option>`).join('')}
 function ranges(){const sel=$('r'),cur=sel.value,max=Math.max(0,...all.map(w=>+w.no||0));let h='<option value="">All numbers</option>';for(let a=1;a<=max;a+=10)h+=`<option value="${a}"${String(a)===cur?' selected':''}>${a}–${a+9}</option>`;sel.innerHTML=h}
+let posMem={};try{posMem=JSON.parse(localStorage.getItem('gmat-pos')||'{}')}catch(e){}
 let shown=[],mode='list',deck=[],at=0,back=false,mix=false;
 function render(){
   words=all.filter(w=>!hidden.has(w.id));
@@ -196,7 +199,7 @@ function render(){
   $('msg').hidden=!!list.length;if(!list.length&&all.length)$('msg').textContent=pool.length?'No matching words.':{list:'No words left to learn.',flash:'No words left to learn.',learned:'No learned words yet.',archive:'No known words archived yet.'}[mode];
 }
 function deal(again){
-  const ids=shown.map(w=>w.id),cur=deck[at];
+  const ids=shown.map(w=>w.id),cur=deck.length?deck[at]:posMem[mode];
   if(again||ids.length!==deck.length||ids.some(i=>!deck.includes(i))){
     deck=ids;
     if(mix)for(let i=deck.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[deck[i],deck[j]]=[deck[j],deck[i]]}
@@ -214,7 +217,8 @@ function draw(){
     ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
     :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}${w.pos?' · '+esc(w.pos):''}</span><span class="hint">Tap to see the meaning</span>`;
   $('cam').href='https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q='+encodeURIComponent(plain(w.term).split(',')[0]);
-  $('pos').textContent=(at+1)+' / '+deck.length;
+  if(document.activeElement!==$('posn'))$('posn').value=at+1;$('posn').max=deck.length;$('tot').textContent='/ '+deck.length;
+  if(posMem[mode]!==deck[at]){posMem[mode]=deck[at];try{localStorage.setItem('gmat-pos',JSON.stringify(posMem))}catch(e){}}
 }
 // Text to read aloud: drop notes in brackets, "a / b" becomes "a, b"
 function plain(t){return t.replace('(something)','something').replace(/\([^)]*\)/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').trim()}
@@ -233,6 +237,9 @@ $('uk').hidden=$('us').hidden=!synth;
 $('uk').addEventListener('click',()=>say('en-GB'));
 $('us').addEventListener('click',()=>say('en-US'));
 function go(d){if(!deck.length)return;synth?.cancel();at=(at+d+deck.length)%deck.length;back=false;draw()}
+function jump(){const v=parseInt($('posn').value,10);if(!deck.length||isNaN(v))return draw();at=Math.min(Math.max(v,1),deck.length)-1;back=false;draw()}
+$('posn').addEventListener('change',jump);
+$('posn').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();jump();$('posn').blur()}});
 function show(m){if(mode!==m){mode=m;deck=[];at=0;back=false}[['tl','list'],['tf','flash'],['tn','learned'],['ta','archive']].forEach(([id,v])=>$(id).setAttribute('aria-pressed',m===v));render()}
 $('tn').addEventListener('click',()=>show('learned'));
 $('ta').addEventListener('click',()=>show('archive'));
