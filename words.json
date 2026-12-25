@@ -2203,5 +2203,18 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 166,
+  "id": "qualifies-a-claim",
+  "term": "qualifies a claim",
+  "pos": "v phrase",
+  "ipa": "/ˈkwɒlɪfaɪz ə kleɪm/",
+  "vi": "giới hạn bớt một nhận định, thêm ngoại lệ (không phải \"đủ điều kiện\")",
+  "ex": "The last sentence qualifies a claim made earlier by adding an exception.",
+  "tip": "\"Món nào cũng ngon, trừ món phở\" → vẫn đúng nhưng bớt lại một chút = qualify",
+  "level": "C2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
