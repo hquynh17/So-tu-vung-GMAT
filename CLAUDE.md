@@ -15,7 +15,7 @@ Trả lời chủ repo bằng tiếng Việt, ngắn gọn.
    - `ipa`: phiên âm IPA.
    - `vi`: 1–2 nghĩa tiếng Việt chính.
    - `ex`: một câu ví dụ đơn giản bằng tiếng Anh.
-   - `tip`: mẹo nhớ từ, tiếng Việt, một dòng thật ngắn, ưu tiên tách gốc từ hoặc liên hệ từ quen (ví dụ "pre- (trước) + sci (biết, như science) → biết trước"). Từ nào cũng phải có.
+   - `tip`: mẹo nhớ từ, tiếng Việt, một dòng thật ngắn. Phải gần gũi, dễ hiểu: liên hệ với từ tiếng Anh dễ (A1–B1), âm đọc gần giống, hoặc hình ảnh đời thường (ví dụ "plate = cái đĩa → món trên đĩa ngon = dễ chấp nhận"). **Không dùng gốc Latin/Hy Lạp** hay gốc từ mà người học không biết. Từ nào cũng phải có.
    - `level`: cấp CEFR (B2, C1, C2). Chủ yếu C1/C2, có thể có B2.
    - `field`: lĩnh vực, **viết tiếng Anh**: "General", "Academic", "Economics", "Legal", "Health (general)", "General science", "Biology / Medicine", "Science (specialised)". Dùng lại các giá trị đã có khi phù hợp.
    - `src`: nguồn, ví dụ "OG Verbal" hoặc tên bài đọc.
