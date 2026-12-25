@@ -1858,5 +1858,29 @@
   "level": "C1",
   "field": "General science",
   "src": "GMAT Quant"
+ },
+ {
+  "no": 155,
+  "id": "fragile",
+  "term": "fragile",
+  "pos": "adj",
+  "ipa": "/ˈfrædʒaɪl/",
+  "vi": "dễ vỡ; mong manh, yếu ớt",
+  "ex": "Be careful, the glass is fragile.",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 156,
+  "id": "fragility",
+  "term": "fragility",
+  "pos": "n",
+  "ipa": "/frəˈdʒɪləti/",
+  "vi": "sự mong manh, tính dễ vỡ",
+  "ex": "The crisis showed the fragility of the economy.",
+  "level": "C1",
+  "field": "General",
+  "src": "OG Verbal"
  }
 ]
