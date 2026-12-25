@@ -822,7 +822,8 @@
   "tip": "scr- như screen (màn hình) → dán mắt soi từng chút",
   "level": "C1",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 60,
@@ -835,7 +836,8 @@
   "tip": "gần giống null, nil (số 0) → biến thành số 0 = hủy bỏ",
   "level": "C2",
   "field": "Legal",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 61,
