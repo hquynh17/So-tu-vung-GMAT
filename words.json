@@ -696,7 +696,8 @@
   "tip": "position (vị trí) → đặt một ý kiến lên bàn = đưa ra giả thuyết",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 51,
@@ -709,7 +710,8 @@
   "tip": "em- (làm cho) + bold (bạo dạn) → làm cho bạo dạn",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 52,
@@ -722,7 +724,8 @@
   "tip": "re- (lại) + vital (sự sống) → sống lại",
   "level": "C1",
   "field": "Economics",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 53,
@@ -735,7 +738,8 @@
   "tip": "im- (không) + material (quan trọng) → không quan trọng",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 54,
@@ -748,7 +752,8 @@
   "tip": "in- (không) + valid (có hiệu lực) → làm mất hiệu lực",
   "level": "C1",
   "field": "Legal",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 55,
