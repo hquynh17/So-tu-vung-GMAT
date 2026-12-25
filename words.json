@@ -388,7 +388,8 @@
   "tip": "post = đăng lên → đăng một giả thuyết lên để bàn",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 29,
@@ -401,7 +402,8 @@
   "tip": "string = sợi dây → siết chặt như dây = nghiêm ngặt",
   "level": "C1",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 30,
@@ -414,7 +416,8 @@
   "tip": "có chữ butt (mông) → có chỗ tựa mông = được chống đỡ",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 31,
@@ -427,7 +430,8 @@
   "tip": "hort gần giống hot → hô hào cho không khí nóng lên",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 32,
@@ -440,7 +444,8 @@
   "tip": "pre- (trước) → tin trước, có bằng chứng mới biết đúng sai",
   "level": "C1",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 33,
@@ -453,7 +458,8 @@
   "tip": "extra- (ra ngoài) → suy ra ngoài phần dữ liệu đang có",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 34,
@@ -466,7 +472,8 @@
   "tip": "gần giống project (dự án) → dự án mới, chưa chắc nên phải đoán",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 35,
@@ -479,7 +486,8 @@
   "tip": "circle (vòng tròn) → đi vòng qua để né = lách luật",
   "level": "C2",
   "field": "Legal",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 36,
