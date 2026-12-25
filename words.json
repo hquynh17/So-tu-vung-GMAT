@@ -766,7 +766,8 @@
   "tip": "bued gần giống blue → nhuộm xanh cả áo = thấm đẫm",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 56,
@@ -779,7 +780,8 @@
   "tip": "gần giống toxic (độc) → noxious cũng là độc hại",
   "level": "C2",
   "field": "General science",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 57,
@@ -792,7 +794,8 @@
   "tip": "idio gần giống idiot → ai cũng thấy hơi khùng = khác người",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 58,
@@ -805,7 +808,8 @@
   "tip": "\"tiền nhiều mà không vui\" → nghe ngược đời mà đúng = nghịch lý",
   "level": "C1",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 59,
