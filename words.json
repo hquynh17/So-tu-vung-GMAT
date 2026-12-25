@@ -2216,5 +2216,18 @@
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 167,
+  "id": "pertains",
+  "term": "pertains (to)",
+  "pos": "v",
+  "ipa": "/pəˈteɪnz/",
+  "vi": "liên quan đến, nói về",
+  "ex": "This rule pertains to all employees.",
+  "tip": "pertain gần giống part (phần) → là một phần của chuyện đó = liên quan đến; nhớ đi với to",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
