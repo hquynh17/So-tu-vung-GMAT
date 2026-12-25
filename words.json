@@ -107,7 +107,8 @@
   "ex": "A normal body temperature is about 37°C.",
   "level": "B1",
   "field": "Health (general)",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "known"
  },
  {
   "no": 11,
