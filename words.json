@@ -1882,5 +1882,17 @@
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
+ },
+ {
+  "no": 157,
+  "id": "ultimate",
+  "term": "ultimate",
+  "pos": "adj",
+  "ipa": "/ˈʌltɪmət/",
+  "vi": "1. cuối cùng, tối hậu; 2. sâu xa, căn bản (ultimate cause: nguyên nhân sâu xa)",
+  "ex": "Poor maintenance was the ultimate cause of the fire.",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
