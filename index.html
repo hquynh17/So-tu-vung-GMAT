@@ -121,7 +121,7 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 <section id="flash" aria-label="Flashcards" hidden>
 <button id="card" type="button" aria-live="polite"></button>
 <div class="nav say"><button id="uk" type="button" aria-label="Listen, British pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>UK</button><button id="us" type="button" aria-label="Listen, American pronunciation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.500-4zM14 3.200v2.100a7 7 0 0 1 0 13.400v2.100a9 9 0 0 0 0-17.600z"/></svg>US</button><a id="cam" target="_blank" rel="noopener">Cambridge</a></div>
-<div class="nav"><button id="pv" type="button">Previous</button><label id="pos"><input id="posn" type="number" min="1" inputmode="numeric" aria-label="Go to card number"><span id="tot"></span></label><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button></div>
+<div class="nav"><button id="pv" type="button">Previous</button><label id="pos"><input id="posn" type="number" min="1" inputmode="numeric" aria-label="Go to card number"><span id="tot"></span></label><button id="nx" type="button">Next</button><button id="sh" type="button" aria-pressed="false">Shuffle</button><button id="rv" type="button" aria-pressed="false" title="Show the Vietnamese meaning first">Reverse: VI → EN</button></div>
 <div class="nav"><button id="fk" class="st" type="button">Known</button><button id="fl2" class="st" type="button">Learned</button><button id="fb" class="st" type="button" hidden>Study again</button></div>
 </section>
 <div class="scroll" id="list"><table class="stack">
@@ -208,15 +208,19 @@ function deal(again){
   }
   draw();
 }
+let rev=false;try{rev=localStorage.getItem('gmat-rev')==='1'}catch(e){}
 function draw(){
   const w=all.find(x=>x.id===deck[at]);
   const fm=mode==='flash'||mode==='learned';
   $('flash').hidden=!fm||!w;$('list').hidden=fm;
   $('fk').hidden=!fm;$('fl2').hidden=mode!=='flash';$('fb').hidden=mode!=='learned';
   if(!w)return;
-  $('card').innerHTML=back
-    ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span>${w.tip?`<span class="tip"><b>Tip:</b> ${esc(w.tip)}</span>`:''}<span class="hint">Tap to see the word</span>`
-    :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}${w.pos?' · '+esc(w.pos):''}</span><span class="hint">Tap to see the meaning</span>`;
+  const word=`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}${w.pos?' · '+esc(w.pos):''}</span>`;
+  $('card').innerHTML=rev
+    ?(back?`${word}<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span>${w.tip?`<span class="tip"><b>Tip:</b> ${esc(w.tip)}</span>`:''}<span class="hint">Tap to flip back</span>`
+          :`<span class="m">${esc(w.vi)}</span>${w.pos?`<span class="ipa">${esc(w.pos)}</span>`:''}<span class="hint">Guess the English word, then tap</span>`)
+    :(back?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span>${w.tip?`<span class="tip"><b>Tip:</b> ${esc(w.tip)}</span>`:''}<span class="hint">Tap to see the word</span>`
+          :`${word}<span class="hint">Tap to see the meaning</span>`);
   $('cam').href='https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q='+encodeURIComponent(plain(w.term).split(',')[0]);
   if(document.activeElement!==$('posn'))$('posn').value=at+1;$('posn').max=deck.length;$('tot').textContent='/ '+deck.length;
   if(posMem[mode]!==deck[at]){posMem[mode]=deck[at];try{localStorage.setItem('gmat-pos',JSON.stringify(posMem))}catch(e){}}
@@ -258,6 +262,8 @@ $('tf').addEventListener('click',()=>show('flash'));
 $('card').addEventListener('click',()=>{back=!back;draw()});
 $('pv').addEventListener('click',()=>go(-1));
 $('nx').addEventListener('click',()=>go(1));
+$('rv').setAttribute('aria-pressed',rev);
+$('rv').addEventListener('click',()=>{rev=!rev;back=false;$('rv').setAttribute('aria-pressed',rev);try{localStorage.setItem('gmat-rev',rev?'1':'0')}catch(e){}draw()});
 $('sh').addEventListener('click',()=>{mix=!mix;$('sh').setAttribute('aria-pressed',mix);deal(true)});
 document.addEventListener('keydown',e=>{if(!(mode==='flash'||mode==='learned')||/INPUT|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
 $('pr').addEventListener('click',()=>{show('list');const r=$('r').value;const t=document.title;document.title='Vocabulary Notebook'+(r?' '+r+'-'+(+r+9):'');print();document.title=t});
