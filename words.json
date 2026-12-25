@@ -96,7 +96,8 @@
   "ex": "The doctor checked my blood pressure.",
   "level": "B1",
   "field": "Health (general)",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 10,
