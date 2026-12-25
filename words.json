@@ -7,6 +7,7 @@
   "ipa": "/sɜːˈkeɪdiən ˈrɪðəm/",
   "vi": "nhịp sinh học ngày đêm",
   "ex": "Working night shifts can disrupt your circadian rhythm.",
+  "tip": "circa (khoảng, vòng) + dies (ngày) → nhịp quay vòng mỗi ngày",
   "level": "C1",
   "field": "Health (general)",
   "src": "OG – SCN passage"
@@ -19,6 +20,7 @@
   "ipa": "/ˌhaɪpəˈθæləməs/",
   "vi": "vùng dưới đồi (một phần của não)",
   "ex": "The hypothalamus helps control hunger and body temperature.",
+  "tip": "hypo- (dưới) + thalamus (đồi não) → vùng dưới đồi",
   "level": "C1",
   "field": "Biology / Medicine",
   "src": "OG – SCN passage"
@@ -31,6 +33,7 @@
   "ipa": "/nɜːv ˈklʌstə(r)/",
   "vi": "cụm dây thần kinh",
   "ex": "A small nerve cluster in the brain controls this reflex.",
+  "tip": "cluster = chùm, cụm (như chùm nho) → cụm dây thần kinh",
   "level": "B2",
   "field": "Biology / Medicine",
   "src": "OG – SCN passage"
@@ -43,6 +46,7 @@
   "ipa": "/ˌbaɪəˈlɒdʒɪkl ˈsaɪkl/",
   "vi": "chu kỳ sinh học",
   "ex": "Sleep and waking follow a biological cycle.",
+  "tip": "cycle = vòng (như bicycle) → vòng lặp của cơ thể",
   "level": "B2",
   "field": "Health (general)",
   "src": "OG – SCN passage"
@@ -55,6 +59,7 @@
   "ipa": "/rɪˈkɜː(r)/",
   "vi": "lặp lại, tái diễn",
   "ex": "The problem recurs every winter.",
+  "tip": "re- (lại) + cur (chạy) → chạy lại lần nữa = tái diễn",
   "level": "C1",
   "field": "Academic",
   "src": "OG – SCN passage",
@@ -68,6 +73,7 @@
   "ipa": "/ɪn ˌsɪŋkrənaɪˈzeɪʃn wɪð/",
   "vi": "đồng bộ với, khớp nhịp với",
   "ex": "The music played in synchronization with the lights.",
+  "tip": "syn- (cùng) + chron (thời gian) → cùng thời điểm = đồng bộ",
   "level": "C1",
   "field": "Academic",
   "src": "OG – SCN passage"
@@ -80,6 +86,7 @@
   "ipa": "/ɜːθs rəʊˈteɪʃn/",
   "vi": "sự tự quay của Trái Đất",
   "ex": "Day and night are caused by Earth's rotation.",
+  "tip": "rotate = xoay tròn → Trái Đất tự xoay",
   "level": "B2",
   "field": "General science",
   "src": "OG – SCN passage",
@@ -93,6 +100,7 @@
   "ipa": "/ˈdeɪli ˌflʌktʃuˈeɪʃnz/",
   "vi": "biến động hằng ngày",
   "ex": "Stock prices show daily fluctuations.",
+  "tip": "fluctuate gốc là \"sóng\" → lên xuống như sóng mỗi ngày",
   "level": "C1",
   "field": "Academic",
   "src": "OG – SCN passage",
@@ -106,6 +114,7 @@
   "ipa": "/ˈblʌd preʃə(r)/",
   "vi": "huyết áp",
   "ex": "The doctor checked my blood pressure.",
+  "tip": "pressure = áp lực → áp lực của máu",
   "level": "B1",
   "field": "Health (general)",
   "src": "OG – SCN passage",
@@ -119,6 +128,7 @@
   "ipa": "/ˈbɒdi ˈtemprətʃə(r)/",
   "vi": "thân nhiệt",
   "ex": "A normal body temperature is about 37°C.",
+  "tip": "temperature = nhiệt độ → nhiệt độ cơ thể",
   "level": "B1",
   "field": "Health (general)",
   "src": "OG – SCN passage",
@@ -132,6 +142,7 @@
   "ipa": "/ækˈtɪvəti ˈlevl/",
   "vi": "mức độ hoạt động",
   "ex": "Children have a higher activity level than adults.",
+  "tip": "active → activity: mức độ \"active\" của mình",
   "level": "B1",
   "field": "Health (general)",
   "src": "OG – SCN passage",
@@ -145,6 +156,7 @@
   "ipa": "/əˈlɜːtnəs/",
   "vi": "sự tỉnh táo",
   "ex": "Coffee can increase your alertness in the morning.",
+  "tip": "alert = cảnh giác → đầu óc \"bật báo động\" = tỉnh táo",
   "level": "B2",
   "field": "General",
   "src": "OG – SCN passage",
@@ -158,6 +170,7 @@
   "ipa": "/sliːp prəˈməʊtɪŋ/",
   "vi": "giúp dễ ngủ, thúc đẩy giấc ngủ",
   "ex": "Warm milk is said to have sleep-promoting effects.",
+  "tip": "promote = thúc đẩy → thúc đẩy giấc ngủ",
   "level": "B2",
   "field": "Health (general)",
   "src": "OG – SCN passage"
@@ -170,6 +183,7 @@
   "ipa": "/ˌmeləˈtəʊnɪn/",
   "vi": "melatonin (hormone điều hòa giấc ngủ)",
   "ex": "Some people take melatonin to deal with jet lag.",
+  "tip": "mela- (đen, tối) → trời tối thì tiết ra, làm buồn ngủ",
   "level": "C1",
   "field": "Health (general)",
   "src": "OG – SCN passage"
@@ -182,6 +196,7 @@
   "ipa": "/ˈretɪnə/",
   "vi": "võng mạc (mắt)",
   "ex": "The retina sends images from the eye to the brain.",
+  "tip": "gốc Latin rete = lưới → \"võng\" mạc cũng là lưới",
   "level": "C1",
   "field": "Biology / Medicine",
   "src": "OG – SCN passage"
@@ -194,6 +209,7 @@
   "ipa": "/ˈdedɪkeɪtɪd tə/",
   "vi": "1. tận tụy, cống hiến cho; 2. chuyên dành cho, chuyên làm việc gì",
   "ex": "This team is dedicated to customer support.",
+  "tip": "dedicate = dành trọn → người thì tận tụy, vật thì chuyên dùng",
   "level": "B2",
   "field": "General",
   "src": "OG – SCN passage"
@@ -206,6 +222,7 @@
   "ipa": "/trænzˈmɪt/",
   "vi": "truyền (tín hiệu, thông tin)",
   "ex": "The sensor transmits data to your phone.",
+  "tip": "trans- (xuyên qua) + mit (gửi) → gửi qua = truyền",
   "level": "B2",
   "field": "Academic",
   "src": "OG – SCN passage"
@@ -218,6 +235,7 @@
   "ipa": "/ˈɡʌvn/",
   "vi": "chi phối, điều khiển; cai trị",
   "ex": "Strict rules govern how the money is spent.",
+  "tip": "government (chính phủ) → govern là cai trị, chi phối",
   "level": "B2",
   "field": "Academic",
   "src": "OG – SCN passage",
@@ -231,6 +249,7 @@
   "ipa": "/ˈtɪʃuː/",
   "vi": "mô (trong cơ thể)",
   "ex": "Muscle tissue repairs itself after exercise.",
+  "tip": "cùng gốc với textile (dệt) → tế bào \"dệt\" lại thành mô",
   "level": "B2",
   "field": "Biology / Medicine",
   "src": "OG – SCN passage"
@@ -243,6 +262,7 @@
   "ipa": "/ət ˈwɪl/",
   "vi": "tùy ý, tùy thích",
   "ex": "Guests can come and go at will.",
+  "tip": "will = ý muốn → theo ý muốn = tùy ý",
   "level": "C1",
   "field": "General",
   "src": "OG – SCN passage"
@@ -255,6 +275,7 @@
   "ipa": "/piːk ækˈtɪvəti/",
   "vi": "lúc hoạt động mạnh nhất, đỉnh hoạt động",
   "ex": "The shop sees peak activity around lunchtime.",
+  "tip": "peak = đỉnh núi → lúc hoạt động lên đỉnh",
   "level": "B2",
   "field": "General",
   "src": "OG – SCN passage",
@@ -268,6 +289,7 @@
   "ipa": "/ʃɪft baɪ/",
   "vi": "dịch chuyển, lệch đi (một khoảng)",
   "ex": "The meeting time shifted by two hours.",
+  "tip": "phím Shift = dịch; by + khoảng cách → lệch đi bao nhiêu",
   "level": "B2",
   "field": "General",
   "src": "OG – SCN passage",
@@ -281,6 +303,7 @@
   "ipa": "/dɪˈspjuːt/",
   "vi": "phản bác, tranh cãi",
   "ex": "Nobody disputes that the plan is expensive.",
+  "tip": "dis- (khác, tách) + pute (nghĩ) → nghĩ khác nhau = tranh cãi",
   "level": "C1",
   "field": "Academic",
   "src": "OG – SCN passage"
@@ -293,6 +316,7 @@
   "ipa": "/kɔː ˈfʌŋkʃnz/",
   "vi": "chức năng cốt lõi",
   "ex": "The app's core functions are free to use.",
+  "tip": "core = lõi → chức năng cốt lõi",
   "level": "B2",
   "field": "General",
   "src": "OG – SCN passage",
@@ -306,6 +330,7 @@
   "ipa": "/ˈreɡjuleɪt/ – /ˌreɡjuˈleɪʃn/",
   "vi": "điều tiết, điều hòa, kiểm soát; (danh từ) sự điều tiết, quy định",
   "ex": "Sleep plays a role in the regulation of appetite.",
+  "tip": "rule, regular cùng gốc reg- (quy tắc) → giữ cho đúng quy tắc",
   "level": "B2",
   "field": "Academic",
   "src": "OG – SCN passage",
@@ -319,6 +344,7 @@
   "ipa": "/ɪkˈstɜːnl kjuːz/",
   "vi": "tín hiệu (yếu tố kích hoạt) từ bên ngoài",
   "ex": "Babies learn to sleep at night through external cues like light and noise.",
+  "tip": "cue đọc như chữ Q → \"đến Q\", tín hiệu tới lượt mình làm",
   "level": "C1",
   "field": "Academic",
   "src": "OG – SCN passage"
@@ -331,6 +357,7 @@
   "ipa": "/əˈsɪdjuəs/",
   "vi": "cần mẫn, siêng năng",
   "ex": "She is an assiduous student who never misses a class.",
+  "tip": "sid/sed = ngồi → ngồi lì làm việc = siêng năng",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -343,6 +370,7 @@
   "ipa": "/ˈpɒstjuleɪt/",
   "vi": "cho rằng, đưa ra giả thuyết",
   "ex": "Scientists postulate that the planet once had water.",
+  "tip": "post = đăng lên → đăng một giả thuyết lên để bàn",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -355,6 +383,7 @@
   "ipa": "/ˈstrɪndʒənt/",
   "vi": "nghiêm ngặt, khắt khe",
   "ex": "The bank has stringent rules for new loans.",
+  "tip": "string = sợi dây → siết chặt như dây = nghiêm ngặt",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -367,6 +396,7 @@
   "ipa": "/ˈbʌtrəs/",
   "vi": "củng cố, hỗ trợ (lập luận)",
   "ex": "New data buttressed her argument.",
+  "tip": "buttress là trụ chống tường nhà thờ → chống đỡ cho lập luận",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -379,6 +409,7 @@
   "ipa": "/ˌeɡzɔːˈteɪʃn/",
   "vi": "lời kêu gọi, lời hô hào",
   "ex": "Despite the coach's exhortations, the team played badly.",
+  "tip": "ex- (ra) + hort (thúc giục) → hô hào mọi người",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -391,6 +422,7 @@
   "ipa": "/prɪˈzʌmpʃn/",
   "vi": "sự giả định, điều mặc định",
   "ex": "The plan rests on the presumption that prices will rise.",
+  "tip": "pre- (trước) → tin trước, có bằng chứng mới biết đúng sai",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -403,6 +435,7 @@
   "ipa": "/ɪkˈstræpəleɪt/",
   "vi": "ngoại suy, suy rộng ra",
   "ex": "You can't extrapolate national trends from one small survey.",
+  "tip": "extra- (ra ngoài) → suy ra ngoài phần dữ liệu đang có",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -415,6 +448,7 @@
   "ipa": "/kənˈdʒektʃə(r)/",
   "vi": "sự phỏng đoán; phỏng đoán",
   "ex": "Without evidence, his theory is pure conjecture.",
+  "tip": "con- (cùng) + ject (ném) → ném các mảnh lại rồi đoán",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -427,6 +461,7 @@
   "ipa": "/ˌsɜːkəmˈvent/",
   "vi": "lách, né tránh (luật, quy định)",
   "ex": "Some firms try to circumvent tax rules.",
+  "tip": "circum- (vòng quanh) + vent (đi) → đi vòng = lách luật",
   "level": "C2",
   "field": "Legal",
   "src": "OG Verbal"
@@ -439,6 +474,7 @@
   "ipa": "/ˌdaɪəˈmetrɪkli əˈpəʊzd/",
   "vi": "hoàn toàn trái ngược",
   "ex": "Their views on the project are diametrically opposed.",
+  "tip": "diameter = đường kính → đứng ở hai đầu đường kính = đối nghịch",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -451,6 +487,7 @@
   "ipa": "/ˈfɔːrʌnə(r)/",
   "vi": "tiền thân, người/vật đi trước",
   "ex": "This old device was the forerunner of the smartphone.",
+  "tip": "fore- (trước) + runner (người chạy) → người chạy trước = tiền thân",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -463,6 +500,7 @@
   "ipa": "/ˌɪndɪˈspjuːtəbli/",
   "vi": "không thể chối cãi",
   "ex": "She is indisputably the best player on the team.",
+  "tip": "in- (không) + dispute (tranh cãi) → không thể cãi",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -475,6 +513,7 @@
   "ipa": "/ˌæntɪˈθetɪkl/",
   "vi": "đối nghịch, trái ngược hẳn với",
   "ex": "Cheating is antithetical to the spirit of the game.",
+  "tip": "anti- (ngược) + thesis (luận điểm) → ngược hẳn; không phải \"ethical\"",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -487,6 +526,7 @@
   "ipa": "/ˈsɜːkəmskraɪbd/",
   "vi": "bị giới hạn, bị hạn chế",
   "ex": "The manager's power is circumscribed by the board.",
+  "tip": "circum- (quanh) + scribe (vẽ) → bị vẽ vòng quanh = giới hạn",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -499,6 +539,7 @@
   "ipa": "/ˈfæsaɪl/",
   "vi": "hời hợt, dễ dãi (quá đơn giản)",
   "ex": "That is a facile answer to a complex problem.",
+  "tip": "gốc Latin facilis = dễ → dễ dãi, hời hợt",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -511,6 +552,7 @@
   "ipa": "/ɪnˈdʒendə(r)/",
   "vi": "gây ra, làm nảy sinh",
   "ex": "The new policy engendered a lot of debate.",
+  "tip": "gen = sinh ra (như generate) → làm nảy sinh",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -523,6 +565,7 @@
   "ipa": "/ˈprɒksɪmət kɔːz/",
   "vi": "nguyên nhân trực tiếp",
   "ex": "The proximate cause of the fire was a faulty wire.",
+  "tip": "proximity = sự gần → nguyên nhân gần nhất = trực tiếp",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -535,6 +578,7 @@
   "ipa": "/rɪˈpjuːdieɪt/",
   "vi": "bác bỏ, chối bỏ",
   "ex": "The minister repudiated the report's claims.",
+  "tip": "gốc Latin là \"ly hôn\" → dứt khoát chối bỏ, không cần bằng chứng",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -547,6 +591,7 @@
   "ipa": "/rɪˈfjuːt/",
   "vi": "bác bỏ (bằng chứng cứ)",
   "ex": "The study refutes the idea that coffee is harmful.",
+  "tip": "refute = prove false → bác bỏ có bằng chứng",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -559,6 +604,7 @@
   "ipa": "/ˈpresiənt/",
   "vi": "có tầm nhìn xa, đoán trước được",
   "ex": "Her warning about the crisis proved prescient.",
+  "tip": "pre- (trước) + sci (biết, như science) → biết trước",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -571,6 +617,7 @@
   "ipa": "/ɪnˈstɪl/",
   "vi": "gieo vào, truyền (niềm tin, thói quen)",
   "ex": "Parents try to instill good habits in their children.",
+  "tip": "still- = giọt → nhỏ từng giọt vào đầu = gieo dần",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -583,6 +630,7 @@
   "ipa": "/ˈʌndəkʌrənt/",
   "vi": "luồng (cảm xúc, xu hướng) ngầm",
   "ex": "There was an undercurrent of anger in the meeting.",
+  "tip": "under (dưới) + current (dòng chảy) → dòng chảy ngầm",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -595,6 +643,7 @@
   "ipa": "/əˈleɪ/",
   "vi": "xoa dịu, làm giảm (lo lắng, nghi ngờ)",
   "ex": "The CEO tried to allay investors' fears.",
+  "tip": "al + lay (đặt xuống) → đặt nỗi lo xuống = xoa dịu",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -607,6 +656,7 @@
   "ipa": "/ˈpɒzɪt/",
   "vi": "cho rằng, đặt ra (giả thuyết)",
   "ex": "Some economists posit that low rates cause bubbles.",
+  "tip": "position = vị trí → đặt ra một giả thuyết",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -619,6 +669,7 @@
   "ipa": "/ɪmˈbəʊldən/",
   "vi": "khích lệ, làm cho bạo dạn hơn",
   "ex": "Early success emboldened the startup to expand.",
+  "tip": "em- (làm cho) + bold (bạo dạn) → làm cho bạo dạn",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -631,6 +682,7 @@
   "ipa": "/riːˈvaɪtəlaɪz/",
   "vi": "hồi sinh, làm sống lại",
   "ex": "The city plans to revitalize its old port area.",
+  "tip": "re- (lại) + vital (sự sống) → sống lại",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -643,6 +695,7 @@
   "ipa": "/ˌɪməˈtɪəriəl/",
   "vi": "không quan trọng, không liên quan",
   "ex": "Whether he meant it or not is immaterial.",
+  "tip": "im- (không) + material (quan trọng) → không quan trọng",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -655,6 +708,7 @@
   "ipa": "/ɪnˈvælɪdeɪt/",
   "vi": "làm mất hiệu lực; bác bỏ",
   "ex": "One mistake can invalidate the whole contract.",
+  "tip": "in- (không) + valid (có hiệu lực) → làm mất hiệu lực",
   "level": "C1",
   "field": "Legal",
   "src": "OG Verbal"
@@ -667,6 +721,7 @@
   "ipa": "/ɪmˈbjuːd wɪð/",
   "vi": "thấm đẫm, tràn đầy (cảm xúc, giá trị)",
   "ex": "Her speech was imbued with hope.",
+  "tip": "gốc Latin là \"làm ướt\" → ngấm vào = thấm đẫm",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -679,6 +734,7 @@
   "ipa": "/ˈnɒkʃəs/",
   "vi": "độc hại",
   "ex": "The factory released noxious gases.",
+  "tip": "nox = hại (như obnoxious) → độc hại",
   "level": "C2",
   "field": "General science",
   "src": "OG Verbal"
@@ -691,6 +747,7 @@
   "ipa": "/ˌɪdiəsɪŋˈkrætɪk/",
   "vi": "đặc thù, khác người",
   "ex": "He has an idiosyncratic way of taking notes.",
+  "tip": "idio- = riêng → kiểu riêng không giống ai",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -703,6 +760,7 @@
   "ipa": "/ˌpærəˈdɒksɪkli/",
   "vi": "nghịch lý thay",
   "ex": "Paradoxically, the more choices we have, the less happy we feel.",
+  "tip": "para- (ngược) + dox (ý kiến) → ngược điều ta nghĩ = nghịch lý",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -715,6 +773,7 @@
   "ipa": "/ˈskruːtənaɪz/",
   "vi": "xem xét kỹ lưỡng",
   "ex": "Investors scrutinized the company's accounts.",
+  "tip": "danh từ là scrutiny → soi từng chút một",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -727,6 +786,7 @@
   "ipa": "/əˈnʌl/",
   "vi": "hủy bỏ, tuyên bố vô hiệu",
   "ex": "The court annulled the agreement.",
+  "tip": "có chữ null (số 0) → biến thành số 0 = hủy bỏ",
   "level": "C2",
   "field": "Legal",
   "src": "OG Verbal"
@@ -739,6 +799,7 @@
   "ipa": "/ˈæmpɑːs/",
   "vi": "thế bế tắc",
   "ex": "Talks between the two sides reached an impasse.",
+  "tip": "im- (không) + pass (qua) → không qua được = bế tắc",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -751,6 +812,7 @@
   "ipa": "/nəˈsesɪteɪt/",
   "vi": "đòi hỏi, buộc phải có",
   "ex": "The new project will necessitate hiring more staff.",
+  "tip": "necessary (cần thiết) → làm cho thành cần thiết",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -763,6 +825,7 @@
   "ipa": "/ˈpresɪdənt/",
   "vi": "tiền lệ",
   "ex": "The decision set a precedent for future cases.",
+  "tip": "pre- (trước) + cede (đi) → việc đi trước = tiền lệ",
   "level": "C1",
   "field": "Legal",
   "src": "OG Verbal"
@@ -775,6 +838,7 @@
   "ipa": "/ˈmɪtɪɡeɪt/",
   "vi": "giảm nhẹ, giảm thiểu",
   "ex": "Diversification helps mitigate risk.",
+  "tip": "gốc Latin mitis = mềm → làm cho mềm đi = giảm nhẹ",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -787,6 +851,7 @@
   "ipa": "/pəˈpetʃueɪt/",
   "vi": "duy trì, kéo dài (thường là điều xấu)",
   "ex": "These stories perpetuate old stereotypes.",
+  "tip": "perpetual = vĩnh viễn → làm cho kéo dài mãi",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -799,6 +864,7 @@
   "ipa": "/ˈvɪndɪkeɪt/",
   "vi": "chứng minh là đúng; minh oan",
   "ex": "The results vindicated her decision.",
+  "tip": "cùng gốc với vindictive (báo thù) → đòi lại công bằng = minh oan",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -811,6 +877,7 @@
   "ipa": "/rɪˈsɪnd/",
   "vi": "hủy bỏ, thu hồi (quyết định, luật)",
   "ex": "The company rescinded the job offer.",
+  "tip": "re- (lại) + scind (cắt) → cắt bỏ = thu hồi",
   "level": "C2",
   "field": "Legal",
   "src": "OG Verbal"
@@ -823,6 +890,7 @@
   "ipa": "/əˈskraɪb tə/",
   "vi": "quy cho, cho là do",
   "ex": "He ascribed his success to hard work.",
+  "tip": "a- (vào) + scribe (viết) → viết tên vào = quy cho",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -835,6 +903,7 @@
   "ipa": "/ˌjuːtɪlɪˈteəriən/",
   "vi": "thực dụng, chú trọng công năng",
   "ex": "The office has a plain, utilitarian design.",
+  "tip": "utility = tiện ích → chỉ cần hữu dụng, không cần đẹp",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -847,6 +916,7 @@
   "ipa": "/ænˈsɪləri/",
   "vi": "phụ trợ, bổ trợ",
   "ex": "The hotel earns money from ancillary services like parking.",
+  "tip": "gốc Latin là \"người hầu\" → chỉ đi phụ giúp = phụ trợ",
   "level": "C2",
   "field": "Economics",
   "src": "OG Verbal"
@@ -859,6 +929,7 @@
   "ipa": "/ˈpælətəbl/",
   "vi": "dễ chấp nhận; ngon miệng",
   "ex": "They made the price rise more palatable with a free gift.",
+  "tip": "palate = vòm miệng, khẩu vị → hợp khẩu vị = dễ chấp nhận",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -871,6 +942,7 @@
   "ipa": "/ˈfʊthəʊld/",
   "vi": "chỗ đứng (trên thị trường)",
   "ex": "The brand gained a foothold in the Asian market.",
+  "tip": "foot (chân) + hold (giữ) → chỗ đặt chân = chỗ đứng",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -883,6 +955,7 @@
   "ipa": "/ɪmˈpenɪtrəbl/",
   "vi": "không thể xuyên qua; khó hiểu",
   "ex": "The legal language was impenetrable to most readers.",
+  "tip": "im- (không) + penetrate (xuyên qua) → không xuyên qua được",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -895,6 +968,7 @@
   "ipa": "/ˈtenɪt/",
   "vi": "nguyên lý, nguyên tắc cốt lõi",
   "ex": "Honesty is a basic tenet of the company.",
+  "tip": "ten = giữ (như maintain) → điều mình luôn giữ = nguyên tắc",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -907,6 +981,7 @@
   "ipa": "/səˈseptəbl/",
   "vi": "dễ bị (ảnh hưởng, mắc bệnh)",
   "ex": "Small firms are more susceptible to economic shocks.",
+  "tip": "cept = nhận (như accept) → dễ \"nhận\" bệnh, dễ bị ảnh hưởng",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -919,6 +994,7 @@
   "ipa": "/eɪˈtɪpɪkl/",
   "vi": "bất thường, không điển hình",
   "ex": "Such a hot winter is atypical for this region.",
+  "tip": "a- (không) + typical (điển hình) → không điển hình",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -931,6 +1007,7 @@
   "ipa": "/ˈstɒkpaɪl/",
   "vi": "kho dự trữ; tích trữ",
   "ex": "People stockpiled rice before the storm.",
+  "tip": "stock (hàng) + pile (chồng) → chất đống hàng = tích trữ",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -943,6 +1020,7 @@
   "ipa": "/rɪˈzʌltənt/",
   "vi": "do đó mà có, hệ quả",
   "ex": "The storm and the resultant flooding closed the roads.",
+  "tip": "có chữ result (kết quả) → là hệ quả của việc trước",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -955,6 +1033,7 @@
   "ipa": "/ʌpˈhiːvl/",
   "vi": "biến động lớn, xáo trộn",
   "ex": "The merger caused major upheaval in the company.",
+  "tip": "up (lên) + heave (nhấc mạnh) → hất tung lên = xáo trộn",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -967,6 +1046,7 @@
   "ipa": "/ɪmˈpiːd/",
   "vi": "cản trở",
   "ex": "Heavy rain impeded the rescue work.",
+  "tip": "ped = chân (như pedal) → vướng chân = cản trở",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -979,6 +1059,7 @@
   "ipa": "/ˈsedntri/",
   "vi": "ít vận động; định cư (không du mục)",
   "ex": "Office workers often have a sedentary lifestyle.",
+  "tip": "sed = ngồi → ngồi suốt = ít vận động",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -991,6 +1072,7 @@
   "ipa": "/dɪsˈkredɪt/",
   "vi": "làm mất uy tín, làm mất tin cậy",
   "ex": "New evidence discredited the old theory.",
+  "tip": "dis- (mất) + credit (uy tín) → làm mất uy tín",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1003,6 +1085,7 @@
   "ipa": "/prəˈpəʊnənt/",
   "vi": "người ủng hộ, người đề xuất",
   "ex": "Proponents of the plan say it will create jobs.",
+  "tip": "pro- = ủng hộ; trái nghĩa là opponent (người phản đối)",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1015,6 +1098,7 @@
   "ipa": "/ˌænɪkˈdəʊtl ˈevɪdəns/",
   "vi": "bằng chứng từ chuyện kể cá nhân (không có hệ thống)",
   "ex": "The claim is based only on anecdotal evidence.",
+  "tip": "anecdote = chuyện kể → bằng chứng kiểu \"nghe kể\"",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1027,6 +1111,7 @@
   "ipa": "/ˈrævɪdʒ/",
   "vi": "tàn phá",
   "ex": "The town was ravaged by floods.",
+  "tip": "vần với savage (hung dữ) và damage (hư hại) → tàn phá",
   "level": "C2",
   "field": "General",
   "src": "OG Verbal"
@@ -1039,6 +1124,7 @@
   "ipa": "/ˈenkleɪv/",
   "vi": "vùng/cộng đồng biệt lập",
   "ex": "The area is a small enclave of artists.",
+  "tip": "en- (trong) + clav (chìa khóa) → bị khóa bên trong = biệt lập",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1051,6 +1137,7 @@
   "ipa": "/əˈɡreəriən/",
   "vi": "(thuộc) nông nghiệp, ruộng đất",
   "ex": "Vietnam was once mainly an agrarian society.",
+  "tip": "agri- = ruộng (như agriculture) → thuộc nông nghiệp",
   "level": "C2",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1063,6 +1150,7 @@
   "ipa": "/ˌhɒməˈdʒiːniəs/",
   "vi": "đồng nhất, giống nhau",
   "ex": "The survey group was too homogeneous to be useful.",
+  "tip": "homo- (giống) + gen (loại) → cùng một loại = đồng nhất",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1075,6 +1163,7 @@
   "ipa": "/ɪnˈtændʒəbl/",
   "vi": "vô hình",
   "ex": "Brand value is an intangible asset.",
+  "tip": "in- (không) + tangible (sờ được) → không sờ được = vô hình",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1087,6 +1176,7 @@
   "ipa": "/ˈdrɔːbæk/",
   "vi": "nhược điểm, bất lợi",
   "ex": "The main drawback of the plan is its cost.",
+  "tip": "draw back = kéo lùi → điểm kéo mình lại = nhược điểm",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1099,6 +1189,7 @@
   "ipa": "/stem frɒm/",
   "vi": "bắt nguồn từ, xuất phát từ",
   "ex": "Most of the problems stem from poor planning.",
+  "tip": "stem = thân cây → mọc ra từ = bắt nguồn từ",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1111,6 +1202,7 @@
   "ipa": "/əbˈskjʊə(r)/",
   "vi": "che khuất, làm mờ; ít người biết",
   "ex": "Clouds obscured the view of the mountain.",
+  "tip": "gốc Latin là \"tối\" → trong bóng tối = khó thấy, ít ai biết",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1123,6 +1215,7 @@
   "ipa": "/ekˈstænt/",
   "vi": "còn tồn tại (đến nay)",
   "ex": "Only a few extant copies of the book remain.",
+  "tip": "ex + stand (đứng) → vẫn còn đứng đó; trái với extinct (tuyệt chủng)",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1135,6 +1228,7 @@
   "ipa": "/əˈvɜːʃn/",
   "vi": "sự ác cảm, sự né tránh (risk aversion: ngại rủi ro)",
   "ex": "Many investors have a strong aversion to risk.",
+  "tip": "a- (tránh) + vers (quay) → quay mặt đi = né tránh",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1147,6 +1241,7 @@
   "ipa": "/ˈædvɜːsli əˈfekt/",
   "vi": "ảnh hưởng bất lợi",
   "ex": "Higher rates could adversely affect sales.",
+  "tip": "adversary = đối thủ → tác động chống lại mình = bất lợi",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1159,6 +1254,7 @@
   "ipa": "/ˈpɔɪnjənt/",
   "vi": "cảm động, xót xa",
   "ex": "The film ends with a poignant scene.",
+  "tip": "gốc Latin là \"đâm\" → đâm vào tim = xót xa",
   "level": "C2",
   "field": "General",
   "src": "OG Verbal"
@@ -1171,6 +1267,7 @@
   "ipa": "/ɪnˈkɜː(r)/",
   "vi": "gánh chịu, phát sinh (chi phí, lỗ)",
   "ex": "The company incurred heavy losses last year.",
+  "tip": "in- (vào) + cur (chạy) → chạy vào rắc rối = gánh chịu",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1183,6 +1280,7 @@
   "ipa": "/ˈpreljuːd/",
   "vi": "khúc dạo đầu, điềm báo trước",
   "ex": "The small protests were a prelude to bigger changes.",
+  "tip": "pre- (trước) + lude (chơi) → chơi trước = dạo đầu",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1195,6 +1293,7 @@
   "ipa": "/ˈiːθɒs/",
   "vi": "tinh thần, giá trị cốt lõi (của tổ chức, cộng đồng)",
   "ex": "The company's ethos is built on teamwork.",
+  "tip": "cùng gốc với ethics (đạo đức) → giá trị cốt lõi",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1207,6 +1306,7 @@
   "ipa": "/ˈprɪstiːn/",
   "vi": "nguyên sơ; như mới",
   "ex": "The island has pristine beaches.",
+  "tip": "nhớ prior (trước đó) → như lúc ban đầu = nguyên sơ",
   "level": "C2",
   "field": "General",
   "src": "OG Verbal"
@@ -1219,6 +1319,7 @@
   "ipa": "/ˈɡɑːnə(r)/",
   "vi": "thu được, nhận được (sự ủng hộ, chú ý)",
   "ex": "The idea garnered support from investors.",
+  "tip": "garner xưa nghĩa là kho thóc → gom về kho = thu được",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1231,6 +1332,7 @@
   "ipa": "/nəʊˈtɔːriəsli/",
   "vi": "nổi tiếng là (theo nghĩa xấu), khét tiếng",
   "ex": "Traffic in this city is notoriously bad.",
+  "tip": "not = biết đến (như note) → ai cũng biết, nhưng là tiếng xấu",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1243,6 +1345,7 @@
   "ipa": "/pəˈveɪsɪv/",
   "vi": "lan rộng, phổ biến khắp nơi",
   "ex": "Smartphones have a pervasive influence on daily life.",
+  "tip": "per- (khắp) + vade (đi) → đi khắp nơi = lan rộng",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1255,6 +1358,7 @@
   "ipa": "/ˈwɒrəntɪd/",
   "vi": "có cơ sở, hợp lý",
   "ex": "Her concern about the delay was warranted.",
+  "tip": "warranty = bảo hành → có bảo đảm = có cơ sở",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1267,6 +1371,7 @@
   "ipa": "/ˌɪrɪˈspektɪv əv/",
   "vi": "bất kể, không tính đến",
   "ex": "Anyone can apply, irrespective of age.",
+  "tip": "ir- (không) + respect (xét đến) → không xét đến = bất kể",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1279,6 +1384,7 @@
   "ipa": "/præɡˈmætɪk/",
   "vi": "thực tế, thực dụng",
   "ex": "We need a pragmatic solution, not a perfect one.",
+  "tip": "cùng gốc với practical → thực tế, làm được việc",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1291,6 +1397,7 @@
   "ipa": "/ˈpɪvətl/",
   "vi": "then chốt, quan trọng nhất",
   "ex": "She played a pivotal role in the deal.",
+  "tip": "pivot = trục xoay → mọi thứ xoay quanh nó = then chốt",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1303,6 +1410,7 @@
   "ipa": "/ˌdetrɪˈmentl/",
   "vi": "có hại, gây tổn hại",
   "ex": "Lack of sleep is detrimental to your health.",
+  "tip": "gốc Latin là \"mài mòn\" → mòn dần = gây hại",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1315,6 +1423,7 @@
   "ipa": "/ɪnˈdjuːs/",
   "vi": "gây ra; thuyết phục, xúi khiến",
   "ex": "Lower prices may induce more people to buy.",
+  "tip": "in- (vào) + duce (dẫn) → dẫn vào = gây ra, xúi khiến",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1327,6 +1436,7 @@
   "ipa": "/ɪkˈsentrɪk/",
   "vi": "lập dị, kỳ quặc",
   "ex": "My neighbor is a bit eccentric but very kind.",
+  "tip": "ec- (ra ngoài) + center (tâm) → lệch tâm = lập dị",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1339,6 +1449,7 @@
   "ipa": "/ʌpˈhəʊld/",
   "vi": "giữ vững; y án (phán quyết)",
   "ex": "The higher court upheld the earlier decision.",
+  "tip": "up (lên) + hold (giữ) → giữ cho đứng vững = giữ nguyên phán quyết",
   "level": "C1",
   "field": "Legal",
   "src": "OG Verbal"
@@ -1351,6 +1462,7 @@
   "ipa": "/kənˈtend/",
   "vi": "cho rằng, khẳng định; đối phó (contend with)",
   "ex": "Critics contend that the plan is too costly.",
+  "tip": "contender = đấu thủ → đấu lý = khẳng định; đấu với = đối phó",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1363,6 +1475,7 @@
   "ipa": "/ɪnˈteɪl/",
   "vi": "kéo theo, đòi hỏi",
   "ex": "The job entails a lot of travel.",
+  "tip": "en + tail (đuôi) → kéo theo cái đuôi = kéo theo",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1375,6 +1488,7 @@
   "ipa": "/ˈspekjələtɪv/",
   "vi": "mang tính phỏng đoán; đầu cơ",
   "ex": "Any figure for next year is purely speculative.",
+  "tip": "spec = nhìn → chỉ nhìn rồi đoán = phỏng đoán, đầu cơ",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1387,6 +1501,7 @@
   "ipa": "/ˈsetbæk/",
   "vi": "trở ngại, bước lùi tạm thời (khác drawback: nhược điểm)",
   "ex": "The project faced a setback when funding was delayed.",
+  "tip": "set (đặt) + back (lùi) → bị đẩy lùi lại = bước lùi",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1399,6 +1514,7 @@
   "ipa": "/ˈwʌrisəm/",
   "vi": "đáng lo ngại",
   "ex": "The rise in debt is a worrisome trend.",
+  "tip": "worry (lo) + -some → gây lo = đáng lo ngại",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1411,6 +1527,7 @@
   "ipa": "/ˌʌnæmˈbɪɡjuəs/",
   "vi": "rõ ràng, không mơ hồ",
   "ex": "The contract must use unambiguous language.",
+  "tip": "un- (không) + ambiguous (mơ hồ) → rõ ràng",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1423,6 +1540,7 @@
   "ipa": "/ɪnˌevɪtəˈbɪləti/",
   "vi": "tính tất yếu, điều không tránh được",
   "ex": "Many see job automation as an inevitability.",
+  "tip": "in- (không) + evitable (tránh được) → không tránh được",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1435,6 +1553,7 @@
   "ipa": "/ˌmɒnəˈlɪθɪk/",
   "vi": "nguyên khối, cứng nhắc (tổ chức lớn khó thay đổi)",
   "ex": "Customers are not a monolithic group.",
+  "tip": "mono- (một) + lith (đá) → một khối đá = nguyên khối",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1447,6 +1566,7 @@
   "ipa": "/ˈmiːdieɪt/",
   "vi": "làm trung gian, hòa giải; chi phối (quá trình)",
   "ex": "A lawyer was hired to mediate the dispute.",
+  "tip": "medi- = giữa (như medium) → đứng giữa = làm trung gian",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1459,6 +1579,7 @@
   "ipa": "/pəˈseptəbl/",
   "vi": "có thể nhận thấy được",
   "ex": "There was a perceptible change in her mood.",
+  "tip": "perceive (nhận thấy) + -ible (có thể) → có thể nhận thấy",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1471,6 +1592,7 @@
   "ipa": "/ˈmɑːdʒɪnəlaɪz/",
   "vi": "gạt ra bên lề, làm yếu vai trò",
   "ex": "Small farmers feel marginalized by big companies.",
+  "tip": "margin = lề giấy → đẩy ra lề = gạt ra bên lề",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1483,6 +1605,7 @@
   "ipa": "/ˈrekənsaɪl/",
   "vi": "dung hòa, làm khớp; hòa giải",
   "ex": "It is hard to reconcile the two sets of figures.",
+  "tip": "re- (lại) + concile (hòa hợp) → làm cho hòa hợp lại",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1495,6 +1618,7 @@
   "ipa": "/kənˈsɜːvətɪvli/",
   "vi": "(ước tính) thận trọng, ở mức thấp",
   "ex": "The project is conservatively valued at $2 million.",
+  "tip": "conservative = thận trọng → ước tính dè dặt, ở mức thấp",
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
@@ -1507,6 +1631,7 @@
   "ipa": "/səˈbɔːdɪnət/",
   "vi": "cấp dưới; phụ thuộc, thứ yếu",
   "ex": "A good manager listens to her subordinates.",
+  "tip": "sub- (dưới) + order (thứ bậc) → thứ bậc dưới = cấp dưới",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1519,6 +1644,7 @@
   "ipa": "/ɪmˈpaʊəd/",
   "vi": "1. được trao quyền; 2. đủ khả năng, đủ tự tin để làm gì",
   "ex": "Customers who understand the product feel empowered to complain about poor quality.",
+  "tip": "em- (trao cho) + power (quyền, sức mạnh) → được trao quyền",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1531,6 +1657,7 @@
   "ipa": "/ðʌs/",
   "vi": "1. vì vậy, do đó; 2. bằng cách này, như vậy",
   "ex": "Sales fell sharply; thus, the company cut costs.",
+  "tip": "thus = therefore = so → thấy thus là sắp có kết quả",
   "level": "B2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1543,6 +1670,7 @@
   "ipa": "/dɪˈpliːt/ – /dɪˈpliːʃn/",
   "vi": "làm cạn kiệt; sự cạn kiệt",
   "ex": "Overfishing has depleted fish stocks in the area.",
+  "tip": "de- (bớt) + plete (đầy, như complete) → hết đầy = cạn kiệt",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1555,6 +1683,7 @@
   "ipa": "/ˈwaɪdspred/",
   "vi": "lan rộng, phổ biến ở nhiều nơi",
   "ex": "The new app is now in widespread use.",
+  "tip": "wide (rộng) + spread (lan) → lan rộng",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1567,6 +1696,7 @@
   "ipa": "/ˈremədi/",
   "vi": "(động từ) khắc phục, sửa chữa; (danh từ) biện pháp khắc phục, phương thuốc",
   "ex": "The company acted quickly to remedy the problem.",
+  "tip": "med = chữa (như medicine) → chữa = khắc phục",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1579,6 +1709,7 @@
   "ipa": "/ˈwɔːtə ˈrʌnɒf/",
   "vi": "nước chảy tràn (nước mưa chảy trên mặt đất, không thấm xuống)",
   "ex": "Concrete roads increase water runoff and cause floods.",
+  "tip": "run (chảy) + off (đi mất) → nước chảy đi mất, không thấm",
   "level": "C1",
   "field": "General science",
   "src": "OG Verbal"
@@ -1591,6 +1722,7 @@
   "ipa": "/ˈwɔːtə ˈpjʊərɪfaɪɪŋ/",
   "vi": "lọc nước, làm sạch nước (purify: làm sạch, tinh lọc)",
   "ex": "Many homes now use a water-purifying system.",
+  "tip": "pure (tinh khiết) + -ify (làm cho) → làm cho sạch",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1603,6 +1735,7 @@
   "ipa": "/ɪnˈdɔːs/",
   "vi": "tán thành, ủng hộ công khai; quảng bá (sản phẩm)",
   "ex": "The board endorsed the new investment plan.",
+  "tip": "dors = lưng → ký vào mặt lưng tờ séc = tán thành",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1615,6 +1748,7 @@
   "ipa": "/ɪnˈdevə(r)/",
   "vi": "(danh từ) nỗ lực; hoạt động, công việc đòi hỏi công sức; (động từ) cố gắng",
   "ex": "Starting a business is a risky endeavor.",
+  "tip": "gốc Pháp devoir = bổn phận → dốc sức làm = nỗ lực",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1627,6 +1761,7 @@
   "ipa": "/ɪˈluːʒn/",
   "vi": "ảo tưởng, ảo giác (be under the illusion that: lầm tưởng rằng)",
   "ex": "The mirror creates the illusion of a bigger room.",
+  "tip": "lus/lud = chơi → bị mắt \"chơi\" mình = ảo giác",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1639,6 +1774,7 @@
   "ipa": "/ɪmˈbreɪs/",
   "vi": "1. ôm; 2. đón nhận, chấp nhận nhiệt tình (ý tưởng, thay đổi)",
   "ex": "Many companies have embraced remote work.",
+  "tip": "brace gốc là \"cánh tay\" → dang tay ôm = đón nhận",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1651,6 +1787,7 @@
   "ipa": "/sɜːv æz/",
   "vi": "đóng vai trò là, được dùng như",
   "ex": "This old house now serves as a small museum.",
+  "tip": "serve (phục vụ) + as (như là) → dùng như là",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1663,6 +1800,7 @@
   "ipa": "/bi tʃɑːdʒd wɪð/",
   "vi": "bị buộc tội, bị cáo buộc (là đã làm gì)",
   "ex": "The manager was charged with hiding the company's losses.",
+  "tip": "charge = gán cho → gán tội; nhớ đi với with",
   "level": "C1",
   "field": "Legal",
   "src": "OG Verbal"
@@ -1675,6 +1813,7 @@
   "ipa": "/ɪz sed tə əˈkɜː(r)/",
   "vi": "được cho là xảy ra",
   "ex": "The problem is said to occur mostly in winter.",
+  "tip": "\"người ta nói là\" → tác giả không khẳng định chắc",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1687,6 +1826,7 @@
   "ipa": "/fəˈsɪlɪteɪts/",
   "vi": "tạo điều kiện, giúp (việc gì) dễ dàng hơn",
   "ex": "The new software facilitates communication between teams.",
+  "tip": "facile = dễ → làm cho dễ hơn",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1699,6 +1839,7 @@
   "ipa": "/ˈnɒvl bɪˈheɪvjə(r)/",
   "vi": "hành vi mới (novel = mới, mới lạ)",
   "ex": "The young birds learned a novel behavior by watching older ones.",
+  "tip": "nov = mới (như innovation) → không phải \"tiểu thuyết\"",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1711,6 +1852,7 @@
   "ipa": "/ˈtɒksɪk ˈsʌbstənsɪz/",
   "vi": "các chất độc hại",
   "ex": "Factories must not release toxic substances into rivers.",
+  "tip": "toxic = độc, substance = chất → chất độc",
   "level": "B2",
   "field": "General science",
   "src": "OG Verbal"
@@ -1723,6 +1865,7 @@
   "ipa": "/kənˈteɪnə(r)/",
   "vi": "vật đựng, đồ chứa (hộp, khay, chai, lọ); công-ten-nơ",
   "ex": "Keep the food in a sealed container.",
+  "tip": "contain (chứa) + -er → vật để chứa",
   "level": "B1",
   "field": "General",
   "src": "OG Verbal"
@@ -1735,6 +1878,7 @@
   "ipa": "/ˈspærəʊz/",
   "vi": "chim sẻ (số ít: sparrow)",
   "ex": "Sparrows often build nests under roofs.",
+  "tip": "nhớ thuyền trưởng Jack Sparrow = \"Jack Chim Sẻ\"",
   "level": "B2",
   "field": "General science",
   "src": "OG Verbal"
@@ -1747,6 +1891,7 @@
   "ipa": "/ˈeɪviən/",
   "vi": "(thuộc) loài chim",
   "ex": "Avian flu spread quickly among the chickens.",
+  "tip": "avi- = chim (như aviation, hàng không) → thuộc loài chim",
   "level": "C2",
   "field": "General science",
   "src": "OG Verbal"
@@ -1759,6 +1904,7 @@
   "ipa": "/ˈspekjuleɪt/",
   "vi": "1. suy đoán, phỏng đoán (khi chưa đủ bằng chứng); 2. đầu cơ",
   "ex": "Experts speculate that prices will fall next year.",
+  "tip": "spec = nhìn → nhìn rồi đoán; đầu cơ cũng là đoán giá",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1771,6 +1917,7 @@
   "ipa": "/hen/",
   "vi": "gà mái",
   "ex": "The hen laid three eggs this week.",
+  "tip": "hen gần giống her (cô ấy) → gà \"cô ấy\" = gà mái",
   "level": "B1",
   "field": "General",
   "src": "OG Verbal"
@@ -1783,6 +1930,7 @@
   "ipa": "/ˈvɪɡərəs/",
   "vi": "mạnh mẽ, mãnh liệt; đầy năng lượng",
   "ex": "The doctor told him to avoid vigorous exercise.",
+  "tip": "vigor = sức sống → đầy sức sống = mạnh mẽ",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1795,6 +1943,7 @@
   "ipa": "/bɪl ˈwaɪpɪŋ/",
   "vi": "(chim) quẹt mỏ, chùi mỏ (bill: mỏ chim)",
   "ex": "Bill-wiping helps birds clean their beaks after eating.",
+  "tip": "bill (mỏ) + wipe (lau) → lau mỏ",
   "level": "C2",
   "field": "General science",
   "src": "OG Verbal"
@@ -1807,6 +1956,7 @@
   "ipa": "/ʌnˌpælətəˈbɪləti/",
   "vi": "tính khó ăn, vị dở (palatable: ngon miệng, dễ chấp nhận)",
   "ex": "The unpalatability of the leaves protects the plant from insects.",
+  "tip": "un- (không) + palate (khẩu vị) → không hợp khẩu vị = khó ăn",
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1819,6 +1969,7 @@
   "ipa": "/ə ˈlɪtl ˈbenɪfɪt/ – /ˈlɪtl ˈbenɪfɪt/",
   "vi": "a little benefit: có một ít lợi ích (ý tích cực); little benefit: hầu như không có lợi ích (ý phủ định)",
   "ex": "The new rule brought little benefit to small firms.",
+  "tip": "có \"a\" là có một ít; mất \"a\" là gần như mất luôn",
   "level": "B2",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1831,6 +1982,7 @@
   "ipa": "/ˈædvɜːsli/",
   "vi": "một cách tiêu cực, bất lợi (react adversely to: phản ứng xấu với)",
   "ex": "Some patients reacted adversely to the new drug.",
+  "tip": "adversary = đối thủ → phản ứng kiểu chống lại = tiêu cực",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
@@ -1843,6 +1995,7 @@
   "ipa": "/ˈpaʊə(r)/",
   "vi": "(toán) lũy thừa (to the power of: mũ)",
   "ex": "Two to the power of three is eight.",
+  "tip": "số mũ cho con số thêm \"sức mạnh\" → lũy thừa",
   "level": "B2",
   "field": "General science",
   "src": "GMAT Quant"
@@ -1855,6 +2008,7 @@
   "ipa": "/ˌekspəˈnenʃl/",
   "vi": "theo cấp số nhân, (thuộc) hàm mũ; tăng rất nhanh",
   "ex": "The company has seen exponential growth in users.",
+  "tip": "exponent = số mũ → tăng theo số mũ = tăng rất nhanh",
   "level": "C1",
   "field": "General science",
   "src": "GMAT Quant"
@@ -1867,6 +2021,7 @@
   "ipa": "/ˈfrædʒaɪl/",
   "vi": "dễ vỡ; mong manh, yếu ớt",
   "ex": "Be careful, the glass is fragile.",
+  "tip": "frag = vỡ (như fragment, mảnh vỡ) → dễ vỡ",
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
@@ -1879,6 +2034,7 @@
   "ipa": "/frəˈdʒɪləti/",
   "vi": "sự mong manh, tính dễ vỡ",
   "ex": "The crisis showed the fragility of the economy.",
+  "tip": "fragile + -ity (danh từ) → sự dễ vỡ, mong manh",
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
@@ -1891,6 +2047,7 @@
   "ipa": "/ˈʌltɪmət/",
   "vi": "1. cuối cùng, tối hậu; 2. sâu xa, căn bản (ultimate cause: nguyên nhân sâu xa)",
   "ex": "Poor maintenance was the ultimate cause of the fire.",
+  "tip": "ultimatum = tối hậu thư → cuối cùng, tận gốc",
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"

@@ -42,6 +42,7 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 #card .ipa{font-size:20px}
 #card .m{font-size:clamp(20px,4vw,26px);line-height:1.35;font-weight:600}
 #card .ex{font-size:18px}
+#card .tip{font-size:16px;line-height:1.5;padding:8px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
 #card .hint{font-size:13px;color:var(--mute);margin-top:8px}
 .nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:16px}
 .nav button{font:inherit;min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
@@ -214,7 +215,7 @@ function draw(){
   $('fk').hidden=!fm;$('fl2').hidden=mode!=='flash';$('fb').hidden=mode!=='learned';
   if(!w)return;
   $('card').innerHTML=back
-    ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
+    ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span>${w.tip?`<span class="tip"><b>Tip:</b> ${esc(w.tip)}</span>`:''}<span class="hint">Tap to see the word</span>`
     :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}${w.pos?' · '+esc(w.pos):''}</span><span class="hint">Tap to see the meaning</span>`;
   $('cam').href='https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q='+encodeURIComponent(plain(w.term).split(',')[0]);
   if(document.activeElement!==$('posn'))$('posn').value=at+1;$('posn').max=deck.length;$('tot').textContent='/ '+deck.length;
