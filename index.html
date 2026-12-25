@@ -102,6 +102,7 @@ td.no{color:var(--mute);font-variant-numeric:tabular-nums;width:3em}
 </form>
 <form id="addf" class="panel" hidden>
 <label>Word / phrase *<input id="a_term" required autocomplete="off"></label>
+<label>Part of speech<input id="a_pos" autocomplete="off" placeholder="n / v / adj / phrase"></label>
 <label>IPA<input id="a_ipa" autocomplete="off" placeholder="/.../"></label>
 <label class="wide">Meaning (Vietnamese) *<input id="a_vi" required autocomplete="off"></label>
 <label class="wide">Example<input id="a_ex" autocomplete="off"></label>
@@ -171,7 +172,7 @@ $('addf').addEventListener('submit',e=>{e.preventDefault();if(!tok)return;
   if(all.some(w=>w.term.trim().toLowerCase()===term.toLowerCase())){$('aerr').textContent='"'+term+'" is already in the notebook.';return}
   let id=slug(term),k=2;const ids=new Set(all.map(w=>w.id));while(ids.has(id))id=slug(term)+'-'+k++;
   const no=Math.max(0,...all.map(w=>+w.no||0))+1;
-  const w={no,id,term,ipa:$('a_ipa').value.trim(),vi,ex:$('a_ex').value.trim(),level:$('a_lv').value,field:$('a_field').value.trim()||'General',src:$('a_src').value.trim()};
+  const w={no,id,term,pos:$('a_pos').value.trim(),ipa:$('a_ipa').value.trim(),vi,ex:$('a_ex').value.trim(),level:$('a_lv').value,field:$('a_field').value.trim()||'General',src:$('a_src').value.trim()};
   op(a=>{if(!a.some(x=>x.id===id))a.push(w)},'Thêm từ '+no+': '+term);
   const f=w.field,s=w.src;$('addf').reset();$('a_field').value=f;$('a_src').value=s;$('aerr').textContent='Added #'+no+' "'+term+'"';$('a_term').focus()});
 try{hidden=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
@@ -186,7 +187,7 @@ function render(){
   const pool=words.filter(w=>stat(w)===want);
   const list=pool.filter(w=>(!f||w.field===f)&&(!s||w.src===s)&&(!r||(w.no>=r&&w.no<r+10))&&(!q||(w.term+' '+w.vi).toLowerCase().includes(q)));
   const acts=w=>mode==='archive'?`<button class="b" type="button" data-act="" data-id="${esc(w.id)}">Study again</button>`:`<button class="k" type="button" data-act="known" data-id="${esc(w.id)}">Known</button><button class="l" type="button" data-act="learned" data-id="${esc(w.id)}">Learned</button>`;
-  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="No.">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b><span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Meaning">${esc(w.vi)}</td><td class="ex" data-l="Example">${esc(w.ex)}</td><td><div class="act">${acts(w)}<button class="del" type="button" data-id="${esc(w.id)}" aria-label="Delete ${esc(w.term)}">Delete</button></div></td></tr>`).join('');
+  $('rows').innerHTML=list.map(w=>`<tr><td class="no" data-l="No.">${esc(w.no??'')}</td><td class="t"><b>${esc(w.term)}</b>${w.pos?`<span class="tag">${esc(w.pos)}</span>`:''}<span class="tag lv">${esc(w.level)}</span><span class="tag">${esc(w.field)}</span></td><td class="ipa" data-l="IPA">${esc(w.ipa)}</td><td data-l="Meaning">${esc(w.vi)}</td><td class="ex" data-l="Example">${esc(w.ex)}</td><td><div class="act">${acts(w)}<button class="del" type="button" data-id="${esc(w.id)}" aria-label="Delete ${esc(w.term)}">Delete</button></div></td></tr>`).join('');
   shown=list;deal();
   const lab={list:'to learn',flash:'to learn',learned:'learned',archive:'known (archived)'}[mode];
   $('n').textContent=list.length+' / '+pool.length+' '+lab+' · '+words.length+' total';
@@ -211,7 +212,7 @@ function draw(){
   if(!w)return;
   $('card').innerHTML=back
     ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
-    :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}</span><span class="hint">Tap to see the meaning</span>`;
+    :`<span class="w" lang="en">${esc(w.term)}</span><span class="ipa">${esc(w.ipa)}${w.pos?' · '+esc(w.pos):''}</span><span class="hint">Tap to see the meaning</span>`;
   $('cam').href='https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q='+encodeURIComponent(plain(w.term).split(',')[0]);
   $('pos').textContent=(at+1)+' / '+deck.length;
 }

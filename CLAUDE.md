@@ -6,11 +6,12 @@ Trả lời chủ repo bằng tiếng Việt, ngắn gọn.
 ## Khi được nhờ "update vào sổ tay" (thêm từ)
 1. Mở `words.json`. Đây là một mảng, mỗi từ là một object:
    ```json
-   {"no": 152, "id": "ten-tu", "term": "...", "ipa": "/.../", "vi": "...", "ex": "...", "level": "C1", "field": "...", "src": "..."}
+   {"no": 152, "id": "ten-tu", "term": "...", "pos": "n", "ipa": "/.../", "vi": "...", "ex": "...", "level": "C1", "field": "...", "src": "..."}
    ```
    - `no`: số thứ tự. Từ mới lấy số lớn nhất hiện có + 1, theo đúng thứ tự người dùng đưa.
    - `id`: chữ thường, không dấu, nối bằng gạch ngang, không trùng id đã có.
    - `term`: giữ **đúng nguyên văn** từ hoặc cụm từ người dùng viết (ví dụ "is said to occur", "novel behavior"). Không rút về dạng gốc, không tách cụm.
+   - `pos`: loại từ, viết tắt tiếng Anh: "n", "v", "adj", "adv", "phrasal v", "n phrase", "v phrase", "adj phrase", "phrase"; nhiều loại thì nối bằng dấu phẩy ("n, v").
    - `ipa`: phiên âm IPA.
    - `vi`: 1–2 nghĩa tiếng Việt chính.
    - `ex`: một câu ví dụ đơn giản bằng tiếng Anh.
