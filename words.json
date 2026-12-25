@@ -2242,5 +2242,18 @@
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
+ },
+ {
+  "no": 169,
+  "id": "prevalence",
+  "term": "prevalence",
+  "pos": "n",
+  "ipa": "/ˈprevələns/",
+  "vi": "sự phổ biến, mức độ phổ biến",
+  "ex": "The prevalence of smartphones has changed how we shop.",
+  "tip": "gần giống available (có sẵn) → đâu cũng có sẵn = phổ biến",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
