@@ -1834,5 +1834,29 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 153,
+  "id": "power",
+  "term": "power",
+  "pos": "n",
+  "ipa": "/ˈpaʊə(r)/",
+  "vi": "(toán) lũy thừa (to the power of: mũ)",
+  "ex": "Two to the power of three is eight.",
+  "level": "B2",
+  "field": "General science",
+  "src": "GMAT Quant"
+ },
+ {
+  "no": 154,
+  "id": "exponential",
+  "term": "exponential",
+  "pos": "adj",
+  "ipa": "/ˌekspəˈnenʃl/",
+  "vi": "theo cấp số nhân, (thuộc) hàm mũ; tăng rất nhanh",
+  "ex": "The company has seen exponential growth in users.",
+  "level": "C1",
+  "field": "General science",
+  "src": "GMAT Quant"
  }
 ]
