@@ -2190,5 +2190,18 @@
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
+ },
+ {
+  "no": 165,
+  "id": "undermine",
+  "term": "undermine",
+  "pos": "v",
+  "ipa": "/ˌʌndəˈmaɪn/",
+  "vi": "làm suy yếu, làm lung lay (lập luận, uy tín, niềm tin)",
+  "ex": "The new evidence undermines his argument.",
+  "tip": "under = bên dưới, mine = đào mỏ → đào bên dưới thì nhà lung lay = làm suy yếu",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
