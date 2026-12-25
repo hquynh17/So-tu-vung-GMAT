@@ -2229,5 +2229,18 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 168,
+  "id": "spurred",
+  "term": "spurred",
+  "pos": "v",
+  "ipa": "/spɜːd/",
+  "vi": "đã thúc đẩy, kích thích (spur: thúc đẩy)",
+  "ex": "Lower taxes spurred investment.",
+  "tip": "cao bồi thúc gót giày vào ngựa → ngựa chạy nhanh hơn = thúc đẩy",
+  "level": "C1",
+  "field": "Economics",
+  "src": "OG Verbal"
  }
 ]
