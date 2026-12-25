@@ -570,7 +570,8 @@
   "tip": "gần giống face + smile → chỉ cười cho qua = hời hợt",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 42,
@@ -583,7 +584,8 @@
   "tip": "gần giống generate (tạo ra) → tạo ra, làm nảy sinh",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 43,
@@ -596,7 +598,8 @@
   "tip": "approximately = gần đúng → nguyên nhân gần nhất = trực tiếp",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 44,
@@ -609,7 +612,8 @@
   "tip": "re- như reject (từ chối) → từ chối thẳng, không cần bằng chứng",
   "level": "C2",
   "field": "Academic",
-  "src": "OG Verbal"
+  "src": "OG Verbal",
+  "status": "learned"
  },
  {
   "no": 45,
