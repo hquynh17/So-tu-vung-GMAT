@@ -207,7 +207,7 @@ function draw(){
   const w=all.find(x=>x.id===deck[at]);
   const fm=mode==='flash'||mode==='learned';
   $('flash').hidden=!fm||!w;$('list').hidden=fm;
-  $('fk').hidden=$('fl2').hidden=mode!=='flash';$('fb').hidden=mode!=='learned';
+  $('fk').hidden=!fm;$('fl2').hidden=mode!=='flash';$('fb').hidden=mode!=='learned';
   if(!w)return;
   $('card').innerHTML=back
     ?`<span class="m">${esc(w.vi)}</span><span class="ex">${esc(w.ex)}</span><span class="hint">Tap to see the word</span>`
