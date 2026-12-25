@@ -24,7 +24,8 @@
   "tip": "hypo gần giống hippo (hà mã) → con hà mã nằm dưới đồi = vùng dưới đồi",
   "level": "C1",
   "field": "Biology / Medicine",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 3,
@@ -37,7 +38,8 @@
   "tip": "cluster = chùm, cụm (như chùm nho) → cụm dây thần kinh",
   "level": "B2",
   "field": "Biology / Medicine",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 4,
@@ -50,7 +52,8 @@
   "tip": "cycle = vòng (như bicycle) → vòng lặp của cơ thể",
   "level": "B2",
   "field": "Health (general)",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 5,
@@ -77,7 +80,8 @@
   "tip": "sync điện thoại với máy tính → hai bên khớp nhau = đồng bộ",
   "level": "C1",
   "field": "Academic",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 7,
@@ -174,7 +178,8 @@
   "tip": "promote = thúc đẩy → thúc đẩy giấc ngủ",
   "level": "B2",
   "field": "Health (general)",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 14,
@@ -187,7 +192,8 @@
   "tip": "\"mê-la-tonin\" → chất làm mình mê man buồn ngủ",
   "level": "C1",
   "field": "Health (general)",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 15,
@@ -200,7 +206,8 @@
   "tip": "màn hình Retina của iPhone → nét như mắt nhìn = võng mạc",
   "level": "C1",
   "field": "Biology / Medicine",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 16,
