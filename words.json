@@ -236,7 +236,8 @@
   "ex": "The shop sees peak activity around lunchtime.",
   "level": "B2",
   "field": "General",
-  "src": "OG – SCN passage"
+  "src": "OG – SCN passage",
+  "status": "learned"
  },
  {
   "no": 22,
