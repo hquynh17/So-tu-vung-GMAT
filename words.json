@@ -2463,5 +2463,18 @@
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 186,
+  "id": "identity",
+  "term": "identity",
+  "pos": "n",
+  "ipa": "/aɪˈdentəti/",
+  "vi": "bản sắc (của một người, một cộng đồng)",
+  "ex": "Language is an important part of cultural identity.",
+  "tip": "ID card cho biết bạn là ai → identity của một cộng đồng = họ là ai = bản sắc",
+  "level": "B2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
