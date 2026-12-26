@@ -2476,5 +2476,18 @@
   "level": "B2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 187,
+  "id": "allegiance",
+  "term": "allegiance",
+  "pos": "n",
+  "ipa": "/əˈliːdʒəns/",
+  "vi": "lòng trung thành (với đất nước, tổ chức, lãnh đạo)",
+  "ex": "Soldiers swear allegiance to their country.",
+  "tip": "gần giống alliance (liên minh) → đã cùng phe thì phải trung thành",
+  "level": "C2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
