@@ -2502,5 +2502,31 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 189,
+  "id": "personal-attainment",
+  "term": "personal attainment",
+  "pos": "n phrase",
+  "ipa": "/ˈpɜːsənl əˈteɪnmənt/",
+  "vi": "thành tựu cá nhân, thành công của bản thân",
+  "ex": "For him, a degree is a mark of personal attainment.",
+  "tip": "attain gần giống obtain (có được) → đạt được = thành tựu",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 190,
+  "id": "receptive",
+  "term": "receptive (to)",
+  "pos": "adj",
+  "ipa": "/rɪˈseptɪv/",
+  "vi": "sẵn sàng đón nhận, cởi mở (với ý tưởng, thông điệp mới)",
+  "ex": "The manager was receptive to our ideas.",
+  "tip": "receive = nhận, reception = quầy lễ tân đón khách → sẵn sàng đón nhận",
+  "level": "C1",
+  "field": "General",
+  "src": "OG Verbal"
  }
 ]
