@@ -2255,5 +2255,18 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 170,
+  "id": "variation-in-length-of-service",
+  "term": "variation in length of service",
+  "pos": "n phrase",
+  "ipa": "/ˌveəriˈeɪʃn ɪn leŋθ əv ˈsɜːvɪs/",
+  "vi": "sự khác nhau về thâm niên (length of service: thâm niên)",
+  "ex": "There is great variation in length of service among the managers.",
+  "tip": "various = nhiều loại khác nhau; length = độ dài; service = phục vụ công ty → làm lâu, làm mau khác nhau",
+  "level": "C1",
+  "field": "Economics",
+  "src": "OG Verbal"
  }
 ]
