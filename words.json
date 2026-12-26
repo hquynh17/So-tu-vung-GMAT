@@ -2489,5 +2489,18 @@
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 188,
+  "id": "prevailing",
+  "term": "prevailing",
+  "pos": "adj",
+  "ipa": "/prɪˈveɪlɪŋ/",
+  "vi": "phổ biến, đang chiếm ưu thế (tại một thời điểm, một nơi)",
+  "ex": "The prevailing view is that prices will rise.",
+  "tip": "cùng họ với prevalence (sự phổ biến) → prevailing = đang phổ biến",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
