@@ -2333,5 +2333,44 @@
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
+ },
+ {
+  "no": 176,
+  "id": "segregated",
+  "term": "segregated",
+  "pos": "adj, v",
+  "ipa": "/ˈseɡrɪɡeɪtɪd/",
+  "vi": "bị tách riêng, bị phân biệt (thường theo chủng tộc)",
+  "ex": "The schools were segregated by race.",
+  "tip": "se- như separate (tách ra) → bị tách riêng ra",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 177,
+  "id": "white-troops",
+  "term": "white troops",
+  "pos": "n phrase",
+  "ipa": "/waɪt truːps/",
+  "vi": "lính da trắng (troops: binh lính, quân đội)",
+  "ex": "Black soldiers were kept apart from white troops.",
+  "tip": "trooper trong Star Wars (stormtrooper) mặc đồ trắng → troops = lính",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 178,
+  "id": "indignities",
+  "term": "indignities",
+  "pos": "n",
+  "ipa": "/ɪnˈdɪɡnətiz/",
+  "vi": "những sự sỉ nhục, cách đối xử làm mất phẩm giá",
+  "ex": "The prisoners suffered many indignities.",
+  "tip": "in- (không) + dignity (phẩm giá) → bị đối xử như không có phẩm giá",
+  "level": "C2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
