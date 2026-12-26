@@ -2281,5 +2281,18 @@
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
+ },
+ {
+  "no": 172,
+  "id": "address",
+  "term": "address",
+  "pos": "v",
+  "ipa": "/əˈdres/",
+  "vi": "1. đề cập đến, bàn tới; 2. giải quyết, xử lý (vấn đề)",
+  "ex": "The article does not address the cost of the plan.",
+  "tip": "ghi đúng địa chỉ thì thư mới tới nơi → nói đúng tới vấn đề = đề cập, giải quyết",
+  "level": "B2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
