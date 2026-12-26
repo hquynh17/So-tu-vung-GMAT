@@ -2307,5 +2307,31 @@
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
+ },
+ {
+  "no": 174,
+  "id": "constituency",
+  "term": "constituency",
+  "pos": "n",
+  "ipa": "/kənˈstɪtjuənsi/",
+  "vi": "1. nhóm người ủng hộ; 2. khu vực bầu cử, cử tri",
+  "ex": "Young voters are his main constituency.",
+  "tip": "gần giống institution (tổ chức) → tổ chức nào cũng cần một nhóm người ủng hộ",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 175,
+  "id": "unity",
+  "term": "unity",
+  "pos": "n",
+  "ipa": "/ˈjuːnəti/",
+  "vi": "sự đoàn kết, thống nhất",
+  "ex": "The team showed great unity.",
+  "tip": "gần giống United States (các bang hợp lại) → hợp thành một = đoàn kết",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
  }
 ]
