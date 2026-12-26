@@ -2424,5 +2424,31 @@
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 183,
+  "id": "tension",
+  "term": "tension",
+  "pos": "n",
+  "ipa": "/ˈtenʃn/",
+  "vi": "sự căng thẳng, mâu thuẫn",
+  "ex": "There is growing tension between the two countries.",
+  "tip": "tense = căng (cơ bắp căng, tình hình căng) → tension = sự căng thẳng",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 184,
+  "id": "conscious",
+  "term": "conscious",
+  "pos": "adj",
+  "ipa": "/ˈkɒnʃəs/",
+  "vi": "có ý thức, có chủ đích",
+  "ex": "She made a conscious effort to speak more slowly.",
+  "tip": "người bất tỉnh là unconscious → bỏ un- đi là tỉnh táo, có ý thức",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
  }
 ]
