@@ -2398,5 +2398,31 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 181,
+  "id": "anthropologist",
+  "term": "anthropologist",
+  "pos": "n",
+  "ipa": "/ˌænθrəˈpɒlədʒɪst/",
+  "vi": "nhà nhân học (nghiên cứu con người, văn hóa, xã hội)",
+  "ex": "The anthropologist lived with the tribe for two years.",
+  "tip": "-ologist như biologist, psychologist → nhà nghiên cứu; ở đây là nghiên cứu con người",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 182,
+  "id": "perceptible-gap",
+  "term": "perceptible gap",
+  "pos": "n phrase",
+  "ipa": "/pəˈseptəbl ɡæp/",
+  "vi": "khoảng cách rõ rệt, có thể nhận thấy được",
+  "ex": "There is a perceptible gap between his words and his actions.",
+  "tip": "\"Mind the gap\" ở ga tàu = coi chừng khe hở → khe hở nhìn thấy được = khoảng cách rõ rệt",
+  "level": "C2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
