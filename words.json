@@ -2294,5 +2294,18 @@
   "level": "B2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 173,
+  "id": "retention",
+  "term": "retention",
+  "pos": "n",
+  "ipa": "/rɪˈtenʃn/",
+  "vi": "sự giữ lại, việc giữ chân (retain: giữ lại)",
+  "ex": "Higher pay improves employee retention.",
+  "tip": "re- (lại) + ten gần giống attend (có mặt) → vẫn có mặt lại đây = được giữ lại",
+  "level": "C1",
+  "field": "Economics",
+  "src": "OG Verbal"
  }
 ]
