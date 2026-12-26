@@ -2268,5 +2268,18 @@
   "level": "C1",
   "field": "Economics",
   "src": "OG Verbal"
+ },
+ {
+  "no": 171,
+  "id": "nor",
+  "term": "nor",
+  "pos": "conj",
+  "ipa": "/nɔː(r)/",
+  "vi": "và cũng không (nor + trợ động từ + chủ ngữ; neither... nor...: không... cũng không...)",
+  "ex": "She doesn't drink coffee, nor does she drink tea.",
+  "tip": "nor = not + or → đã có \"not\" sẵn nên không thêm not nữa; nhớ đảo ngữ: nor does she",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
  }
 ]
