@@ -2372,5 +2372,31 @@
   "level": "C2",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 179,
+  "id": "only-to-find",
+  "term": "only to find",
+  "pos": "phrase",
+  "ipa": "/ˈəʊnli tə faɪnd/",
+  "vi": "để rồi (thất vọng, bất ngờ) nhận ra",
+  "ex": "He rushed to the station, only to find that the train had left.",
+  "tip": "chạy tới quán quen, chỉ để thấy quán đóng cửa → only to find = để rồi nhận ra",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 180,
+  "id": "be-subjected-to",
+  "term": "be subjected to",
+  "pos": "v phrase",
+  "ipa": "/bi səbˈdʒektɪd tə/",
+  "vi": "phải chịu đựng, bị bắt phải chịu (điều tệ)",
+  "ex": "The workers were subjected to unfair treatment.",
+  "tip": "subject = môn học → bị bắt học môn mình ghét = phải chịu đựng",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
