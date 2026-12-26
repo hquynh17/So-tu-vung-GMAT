@@ -2450,5 +2450,18 @@
   "level": "B2",
   "field": "General",
   "src": "OG Verbal"
+ },
+ {
+  "no": 185,
+  "id": "revitalization-movement",
+  "term": "revitalization movement",
+  "pos": "n phrase",
+  "ipa": "/riːˌvaɪtəlaɪˈzeɪʃn ˈmuːvmənt/",
+  "vi": "phong trào phục hưng (văn hóa, tinh thần của một cộng đồng)",
+  "ex": "The revitalization movement brought new pride to the community.",
+  "tip": "re- (lại) + vital (sự sống) → sống lại = phục hưng; movement = nhiều người cùng \"move\" = phong trào",
+  "level": "C2",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
