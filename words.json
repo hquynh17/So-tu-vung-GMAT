@@ -2528,5 +2528,18 @@
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
+ },
+ {
+  "no": 191,
+  "id": "sloth-bear",
+  "term": "sloth bear",
+  "pos": "n phrase",
+  "ipa": "/sləʊθ beə(r)/",
+  "vi": "gấu lười (loài gấu ăn kiến, mối ở Nam Á)",
+  "ex": "The sloth bear carries her cubs on her back.",
+  "tip": "con lười trong phim Zootopia là sloth; bear = gấu → gấu lười (là gấu thật)",
+  "level": "C2",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
