@@ -1729,7 +1729,7 @@
   "term": "widespread",
   "pos": "adj",
   "ipa": "/ˈwaɪdspred/",
-  "vi": "lan rộng, phổ biến ở nhiều nơi",
+  "vi": "phổ biến (ở nhiều nơi); lan rộng",
   "ex": "The new app is now in widespread use.",
   "tip": "wide (rộng) + spread (lan) → lan rộng",
   "level": "B2",
@@ -2644,6 +2644,45 @@
   "tip": "game có kỹ năng provoke để khiêu khích quái đánh mình → bị chọc giận",
   "level": "C1",
   "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 200,
+  "id": "foraging",
+  "term": "foraging",
+  "pos": "n",
+  "ipa": "/ˈfɒrɪdʒɪŋ/",
+  "vi": "việc đi kiếm ăn (của con vật) (forage: kiếm ăn)",
+  "ex": "The bears spend most of the day foraging.",
+  "tip": "forage = đi tìm for food → đi kiếm ăn",
+  "level": "C2",
+  "field": "General science",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 201,
+  "id": "persist",
+  "term": "persist",
+  "pos": "v",
+  "ipa": "/pəˈsɪst/",
+  "vi": "1. còn tồn tại, kéo dài; 2. kiên trì",
+  "ex": "If the pain persists, see a doctor.",
+  "tip": "gần giống exist (tồn tại) → persist = vẫn còn tồn tại",
+  "level": "C1",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 202,
+  "id": "habitat",
+  "term": "habitat",
+  "pos": "n",
+  "ipa": "/ˈhæbɪtæt/",
+  "vi": "môi trường sống (của con vật, cây cối)",
+  "ex": "The forest is the natural habitat of many birds.",
+  "tip": "gần giống habit (thói quen) → nơi con vật quen sống = môi trường sống",
+  "level": "B2",
+  "field": "General science",
   "src": "OG Verbal"
  }
 ]
