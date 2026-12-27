@@ -2684,5 +2684,57 @@
   "level": "B2",
   "field": "General science",
   "src": "OG Verbal"
+ },
+ {
+  "no": 203,
+  "id": "confronted",
+  "term": "confronted",
+  "pos": "v",
+  "ipa": "/kənˈfrʌntɪd/",
+  "vi": "1. bị đối đầu, bị chặn mặt; 2. phải đối mặt với (confronted with)",
+  "ex": "The company was confronted with rising costs.",
+  "tip": "có chữ front (phía trước) → đứng chặn ngay trước mặt = đối đầu",
+  "level": "C1",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 204,
+  "id": "topple-trees",
+  "term": "topple trees",
+  "pos": "v phrase",
+  "ipa": "/ˈtɒpl triːz/",
+  "vi": "làm đổ cây, húc đổ cây (topple: làm đổ, lật đổ)",
+  "ex": "Elephants are strong enough to topple trees.",
+  "tip": "top = phần đỉnh → đỉnh nặng quá nên đổ xuống = topple",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 205,
+  "id": "key-stimulus",
+  "term": "key stimulus",
+  "pos": "n phrase",
+  "ipa": "/kiː ˈstɪmjələs/",
+  "vi": "tác nhân chính, yếu tố thúc đẩy chính",
+  "ex": "Lower prices were a key stimulus for sales.",
+  "tip": "key = chìa khóa, quan trọng nhất; gói stimulus = gói kích cầu kinh tế → yếu tố kích thích chính",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 206,
+  "id": "adaptive",
+  "term": "adaptive",
+  "pos": "adj",
+  "ipa": "/əˈdæptɪv/",
+  "vi": "1. biết thích nghi (người, hệ thống); 2. giúp thích nghi, có lợi (đặc điểm, hành vi)",
+  "ex": "Thick fur is adaptive in cold places.",
+  "tip": "adapter = cục chuyển để sạc hợp với ổ điện → adaptive = giúp hợp với môi trường",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
