@@ -2541,5 +2541,18 @@
   "level": "C2",
   "field": "General science",
   "src": "OG Verbal"
+ },
+ {
+  "no": 192,
+  "id": "cubs",
+  "term": "cubs",
+  "pos": "n",
+  "ipa": "/kʌbz/",
+  "vi": "con non (của gấu, sư tử, hổ, cáo...) (số ít: cub)",
+  "ex": "The lion cubs stayed close to their mother.",
+  "tip": "Simba lúc nhỏ trong The Lion King là một lion cub = sư tử con",
+  "level": "B2",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
