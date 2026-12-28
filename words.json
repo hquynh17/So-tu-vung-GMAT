@@ -2749,5 +2749,31 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 208,
+  "id": "prey-on-upon",
+  "term": "prey on/upon",
+  "pos": "phrasal v",
+  "ipa": "/preɪ ɒn/ – /preɪ əˈpɒn/",
+  "vi": "săn bắt, ăn thịt",
+  "ex": "Tigers prey on deer.",
+  "tip": "chữ prey gần giống predator (thú săn mồi) → prey on = đi săn con khác",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 209,
+  "id": "be-preyed-on-upon-by",
+  "term": "be preyed on/upon by",
+  "pos": "v phrase",
+  "ipa": "/bi preɪd ˈɒn baɪ/ – /bi preɪd əˈpɒn baɪ/",
+  "vi": "bị săn bắt, bị ăn thịt (bởi con gì)",
+  "ex": "Deer are preyed upon by tigers.",
+  "tip": "có be + by = câu bị động → bị con khác săn",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
