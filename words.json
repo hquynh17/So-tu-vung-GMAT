@@ -2736,5 +2736,18 @@
   "level": "C1",
   "field": "General science",
   "src": "OG Verbal"
+ },
+ {
+  "no": 207,
+  "id": "assertion",
+  "term": "assertion",
+  "pos": "n",
+  "ipa": "/əˈsɜːʃn/",
+  "vi": "lời khẳng định, nhận định (assert: khẳng định)",
+  "ex": "There is no evidence to support his assertion.",
+  "tip": "assert gần giống certain (chắc chắn) → nói một cách chắc chắn = khẳng định",
+  "level": "C1",
+  "field": "Academic",
+  "src": "OG Verbal"
  }
 ]
