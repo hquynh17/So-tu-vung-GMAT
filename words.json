@@ -2775,5 +2775,18 @@
   "level": "C1",
   "field": "General science",
   "src": "OG Verbal"
+ },
+ {
+  "no": 210,
+  "id": "schooling-of-fish",
+  "term": "schooling of fish",
+  "pos": "n phrase",
+  "ipa": "/ˈskuːlɪŋ əv fɪʃ/",
+  "vi": "việc cá bơi thành đàn (a school of fish: một đàn cá)",
+  "ex": "Schooling of fish makes it harder for predators to catch them.",
+  "tip": "học sinh ở school đi thành từng nhóm → cá cũng bơi thành school = đàn cá",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
