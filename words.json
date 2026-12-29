@@ -2827,5 +2827,18 @@
   "level": "C1",
   "field": "Academic",
   "src": "OG Verbal"
+ },
+ {
+  "no": 214,
+  "id": "striking-prey",
+  "term": "striking prey",
+  "pos": "v phrase",
+  "ipa": "/ˈstraɪkɪŋ preɪ/",
+  "vi": "tấn công, vồ con mồi (strike: tấn công, đánh)",
+  "ex": "Snakes are very fast when striking prey.",
+  "tip": "game Counter-Strike là game bắn nhau → strike = tấn công; prey = con mồi",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
