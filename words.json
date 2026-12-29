@@ -2788,5 +2788,31 @@
   "level": "C1",
   "field": "General science",
   "src": "OG Verbal"
+ },
+ {
+  "no": 211,
+  "id": "sphere",
+  "term": "sphere",
+  "pos": "n",
+  "ipa": "/sfɪə(r)/",
+  "vi": "1. hình cầu, khối cầu; 2. lĩnh vực, phạm vi",
+  "ex": "The Earth is roughly a sphere.",
+  "tip": "atmosphere (khí quyển) là lớp khí bao tròn quanh Trái Đất → sphere = khối cầu",
+  "level": "C1",
+  "field": "General science",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 212,
+  "id": "compact-group",
+  "term": "compact group",
+  "pos": "n phrase",
+  "ipa": "/kəmˈpækt ɡruːp/",
+  "vi": "nhóm tụ lại sát nhau, dày đặc",
+  "ex": "The birds flew in a compact group.",
+  "tip": "hộp phấn compact nhỏ gọn bỏ túi → compact = gọn, sát lại",
+  "level": "B2",
+  "field": "General science",
+  "src": "OG Verbal"
  }
 ]
