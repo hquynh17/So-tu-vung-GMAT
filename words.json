@@ -2854,5 +2854,57 @@
   "level": "C1",
   "field": "General",
   "src": "OG Verbal"
+ },
+ {
+  "no": 216,
+  "id": "adjacent",
+  "term": "adjacent (to)",
+  "pos": "adj",
+  "ipa": "/əˈdʒeɪsnt/",
+  "vi": "liền kề, nằm cạnh",
+  "ex": "The hotel is adjacent to the station.",
+  "tip": "ghế bên cạnh trên máy bay là adjacent seat → adjacent = ngay bên cạnh",
+  "level": "C1",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 217,
+  "id": "indian-reservation",
+  "term": "Indian reservation",
+  "pos": "n phrase",
+  "ipa": "/ˈɪndiən ˌrezəˈveɪʃn/",
+  "vi": "khu đất dành riêng cho người Mỹ bản địa",
+  "ex": "Many families still live on the Indian reservation.",
+  "tip": "reserve a table = giữ bàn riêng cho mình → reservation = đất giữ riêng cho người bản địa",
+  "level": "C1",
+  "field": "Legal",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 218,
+  "id": "american-indian",
+  "term": "American Indian",
+  "pos": "n phrase",
+  "ipa": "/əˌmerɪkən ˈɪndiən/",
+  "vi": "người Mỹ bản địa (người da đỏ), không phải người Ấn Độ",
+  "ex": "American Indians lived on this land long before the settlers came.",
+  "tip": "Columbus tới châu Mỹ mà tưởng là Ấn Độ (India) nên gọi người ở đó là Indian",
+  "level": "B2",
+  "field": "General",
+  "src": "OG Verbal"
+ },
+ {
+  "no": 219,
+  "id": "treaty",
+  "term": "treaty",
+  "pos": "n",
+  "ipa": "/ˈtriːti/",
+  "vi": "hiệp ước (giữa các nước, các bên)",
+  "ex": "The two countries signed a peace treaty.",
+  "tip": "treat = đối xử → treaty = giấy thỏa thuận hai bên đối xử với nhau thế nào",
+  "level": "C1",
+  "field": "Legal",
+  "src": "OG Verbal"
  }
 ]
